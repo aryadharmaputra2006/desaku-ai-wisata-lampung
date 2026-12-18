@@ -1,4 +1,5 @@
-/* Data terstruktur DESAKU AI — Provinsi Lampung.
+/**
+ * Data terstruktur DESAKU AI — Provinsi Lampung.
  * Catatan keakuratan: Data yang belum terverifikasi (harga tiket, jam operasional,
  * rating, fasilitas detail, atau alamat lengkap) dibiarkan null / [] agar UI
  * menampilkan "Informasi belum tersedia".
@@ -36,21 +37,21 @@ const kategoriData = [
 
 const bannerData = [
   {
-    gambar: "assets/images/banner1.png",
+    gambar: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1400&q=80",
     label: "WISATA KEMILING",
     judul: "Jelajahi Serunya Wisata di Kemiling",
     deskripsi: "Temukan beragam destinasi populer mulai dari spot foto, pemandangan kota, hingga wahana seru keluarga di Bandar Lampung.",
     tautan: "wisata.html?wilayah=Bandar%20Lampung"
   },
   {
-    gambar: "assets/images/banner2.png",
+    gambar: "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1400&q=80",
     label: "STAYCATION & VILLA",
     judul: "Pengalaman Menginap Nyaman & Asri",
     deskripsi: "Pilihan suasana penginapan yang tenang untuk menemani liburan bersama keluarga maupun pasangan di Lampung.",
     tautan: "wisata.html?kategori=Penginapan"
   },
   {
-    gambar: "assets/images/banner3.png",
+    gambar: "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=1400&q=80",
     label: "EVENT & BUDAYA",
     judul: "Ragam Acara & Potensi Lokal Lampung",
     deskripsi: "Ikuti kemeriahan festival budaya, pameran UMKM, dan kuliner nusantara di berbagai sudut Provinsi Lampung.",
@@ -65,9 +66,9 @@ const wisataData = [
     kategori: "Pantai",
     kabupaten: "Pesawaran",
     lokasi: "Kabupaten Pesawaran, Lampung",
-    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaGlj-DK-TkAAWamXZyMOR2pjTdn_hy27wK_E9boEDXlPUsUs2Cxsn-cXo&s=10",
+    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-dh31kAkvPKbQ7R4xNswlL_dpZxzTYTor1p2NjjDDqg&s=10",
     galeri: [
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaGlj-DK-TkAAWamXZyMOR2pjTdn_hy27wK_E9boEDXlPUsUs2Cxsn-cXo&s=10"
+      "https://fantastrip.id/wp-content/uploads/2-64.png"
     ],
     deskripsi: "Destinasi bahari populer di Pesawaran yang dikenal dengan panorama pulau dan pengalaman wisata laut.",
     dayaTarik: ["Panorama pulau tropis", "Wisata bahari dan laut", "Pemandangan pesisir"],
@@ -85,7 +86,7 @@ const wisataData = [
     kategori: "Pantai",
     kabupaten: "Tanggamus",
     lokasi: "Kabupaten Tanggamus, Lampung",
-    gambar: "https://mitra.boatria.com/assets/customers/878-wijayaboatria/c6c7c6188c23af764a0490703864629d.jpg",
+    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNmkFya_tLH4e2ChkyDd3V-lg44yztUa95PAiagVJ1Gw&s=10",
     galeri: [
       "https://mitra.boatria.com/assets/customers/878-wijayaboatria/c6c7c6188c23af764a0490703864629d.jpg"
     ],
@@ -245,9 +246,9 @@ const wisataData = [
     kategori: "Budaya",
     kabupaten: "Lampung Selatan",
     lokasi: "Kabupaten Lampung Selatan, Lampung",
-    gambar: "https://indonesiatraveler.id/wp-content/uploads/2026/05/Menara-Siger2.jpg",
+    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvBlgCQn6zbnN_J4E8h0v37Kq5Uj7nr1sCE0CYru6TQA&s=10",
     galeri: [
-      "https://indonesiatraveler.id/wp-content/uploads/2026/05/Menara-Siger2.jpg"
+      "https://pariwisatalamsel.com/wisata/menara-siger"
     ],
     deskripsi: "Landmark ikonik Provinsi Lampung di kawasan Bakauheni yang merepresentasikan identitas budaya daerah.",
     dayaTarik: ["Ikon budaya Provinsi Lampung", "Pemandangan kawasan pelabuhan dan selat"],
@@ -285,9 +286,9 @@ const wisataData = [
     kategori: "Edukasi",
     kabupaten: "Bandar Lampung",
     lokasi: "Kecamatan Kemiling, Bandar Lampung",
-    gambar: "assets/images/banner1.png",
+    gambar: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80",
     galeri: [
-      "assets/images/banner1.png"
+      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80"
     ],
     deskripsi: "Wahana rekreasi keluarga di kawasan Kemiling, Bandar Lampung dengan seluncuran warna-warni yang populer.",
     dayaTarik: ["Wahana rekreasi seru", "Cocok untuk liburan keluarga"],
@@ -345,14 +346,14 @@ const artikelData = [
 const promoData = [
   {
     id: 1,
-    gambar: "assets/images/cs1.png",
+    gambar: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80",
     judul: "Promo Wisata Lengkung Langit",
     lokasi: "Kemiling, Bandar Lampung",
     deskripsi: "Referensi promosi destinasi unggulan di kawasan Kemiling. Cek informasi terbaru langsung di lokasi."
   },
   {
     id: 2,
-    gambar: "assets/images/cs2.png",
+    gambar: "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=1000&q=80",
     judul: "Promo Camping Wira Garden",
     lokasi: "Kemiling, Bandar Lampung",
     deskripsi: "Inspirasi paket berkemah bernuansa alam. Verifikasi ketersediaan dan ketentuan langsung kepada pengelola."
