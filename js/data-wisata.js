@@ -259,9 +259,9 @@ const wisataData = [
     kategori: "Edukasi",
     kabupaten: "Bandar Lampung",
     lokasi: "Kota Bandar Lampung, Lampung",
-    gambar: "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80",
+    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0iSH2bnVVOjYLrawMdhsHB3hfucC5RL4gtJnWs_0iYQ&s",
     galeri: [
-      "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=80"
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRLl_7IlDHrOy1MfLzo41GDDRX27uArF97LKxgpJj5PRj1mzHQdEThLm1z&s=10"
     ],
     deskripsi: "Taman wisata dan rekreasi keluarga bernuansa alam di Kota Bandar Lampung.",
     dayaTarik: ["Wisata keluarga", "Ruang terbuka hijau"],
@@ -279,9 +279,9 @@ const wisataData = [
     kategori: "Edukasi",
     kabupaten: "Bandar Lampung",
     lokasi: "Kecamatan Kemiling, Bandar Lampung",
-    gambar: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80",
+    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcwfLKakrRiEnnDmXeNGK_kWuKpwCmMHEgObtZa1-ChX9TohfXX8skBrio&s=10",
     galeri: [
-      "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80"
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbxHJFhIMwa3f9g1R5M4O3KBX8y-yp25Tz_U9UxbH1dys9PTv3dTHkMCKK&s=10"
     ],
     deskripsi: "Wahana rekreasi keluarga di kawasan Kemiling, Bandar Lampung dengan seluncuran warna-warni yang populer.",
     dayaTarik: ["Wahana rekreasi seru", "Cocok untuk liburan keluarga"],
@@ -299,9 +299,9 @@ const wisataData = [
     kategori: "Pegunungan",
     kabupaten: "Bandar Lampung",
     lokasi: "Kota Bandar Lampung, Lampung",
-    gambar: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=80",
+    gambar: "https://blue.kumparan.com/image/upload/fl_progressive,fl_lossy,c_fill,f_auto,q_auto:best,w_640/v1644813433/cnkpvop1md3olr4ftumc.jpg",
     galeri: [
-      "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=80"
+      "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/c8749121-5a10-40de-813c-c0076846bd57_66a17b1b-fb7f-420a-89a3-ad860ab465d4_Go-Biz_20191126_075551.jpeg"
     ],
     deskripsi: "Destinasi wisata bernuansa agro dan perbukitan yang menawarkan suasana santai di Bandar Lampung.",
     dayaTarik: ["Nuansa perbukitan dan alam", "Area bersantai keluarga"],
