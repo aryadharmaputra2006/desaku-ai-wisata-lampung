@@ -30,21 +30,21 @@ const kategoriData = [
 
 const bannerData = [
   {
-    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyrcBOfIdv9jrxgzUqGZQ_XLOWhtM1t040jcQprDiEc0q-PM4shcFrgGE&s=10",
+    gambar: "assets/images/banner1.png",
     label: "WISATA KEMILING",
     judul: "Jelajahi Serunya Wisata di Kemiling",
     deskripsi: "Temukan beragam destinasi populer mulai dari spot foto, pemandangan kota, hingga wahana seru keluarga di Bandar Lampung.",
     tautan: "wisata.html?wilayah=Bandar%20Lampung"
   },
   {
-    gambar: "https://www.rumah123.com/seo-cms/assets/wira_garden_5538c93300/wira_garden_5538c93300.jpg",
+    gambar: "assets/images/banner2.png",
     label: "STAYCATION & VILLA",
     judul: "Pengalaman Menginap Nyaman & Asri",
     deskripsi: "Pilihan suasana penginapan yang tenang untuk menemani liburan bersama keluarga maupun pasangan di Lampung.",
     tautan: "wisata.html?kategori=Penginapan"
   },
   {
-    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWpoAMjCrSN3cVSO4tRFB5YNVDlRPwrURjFoM8xx1ZYI7iPBaIP-C5WGE&s=10",
+    gambar: "assets/images/banner3.png",
     label: "EVENT & BUDAYA",
     judul: "Ragam Acara & Potensi Lokal Lampung",
     deskripsi: "Ikuti kemeriahan festival budaya, pameran UMKM, dan kuliner nusantara di berbagai sudut Provinsi Lampung.",
