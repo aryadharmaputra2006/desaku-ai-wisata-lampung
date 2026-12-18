@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Katalog lengkap destinasi wisata Provinsi Lampung — DESAKU AI." />
+  <title>Jelajahi Wisata — DESAKU AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/images/logo-desaku-ai.png" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="DESAKU AI Beranda">
+      <img src="assets/images/logo-desaku-ai.png" alt="DESAKU AI" style="height: 44px; width: auto;" />
+    </a>
+    <nav class="desktop-nav" aria-label="Navigasi utama">
+      <a class="" href="index.html">Beranda</a>
+      <a class="active" href="wisata.html">Jelajahi Wisata</a>
+      <a href="index.html#kategori">Kategori</a>
+      <a href="index.html#tentang">Tentang Kami</a>
+      <a href="index.html#kontak">Kontak</a>
+    </nav>
+    <div class="top-actions">
+      <button class="icon-btn" id="favoriteShortcut" aria-label="Lihat wisata favorit">♡<span class="favorite-count" id="favoriteCount">0</span></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+    </div>
+  </header>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Navigasi mobile">
+    <a href="index.html">Beranda</a>
+    <a href="wisata.html">Jelajahi Wisata</a>
+    <a href="index.html#kategori">Kategori</a>
+    <a href="index.html#tentang">Tentang Kami</a>
+    <a href="index.html#kontak">Kontak</a>
+  </nav>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <span class="eyebrow">Katalog Destinasi</span>
+        <h1>Jelajahi Wisata Lampung</h1>
+        <p>Cari dan saring destinasi berdasarkan nama, kabupaten/kota, maupun kategori wisata secara real-time.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:32px;">
+      <div class="container">
+        <div class="catalog-toolbar">
+          <div class="search-wrap-inline">
+            <input id="catalogSearch" class="field-input" type="search" placeholder="Cari nama wisata atau kabupaten/kota..." aria-label="Cari wisata">
+            <button id="clearSearchBtn" class="clear-btn" type="button" aria-label="Hapus pencarian">×</button>
+          </div>
+          <select id="regionFilter" class="field-select" aria-label="Filter wilayah"></select>
+          <select id="categoryFilter" class="field-select" aria-label="Filter kategori"></select>
+          <button id="resetFilterBtn" class="btn-outline" type="button">Reset</button>
+        </div>
+
+        <div class="filter-chips" id="catalogCategoryChips"></div>
+
+        <div class="catalog-meta">
+          <span id="catalogCount">Memuat destinasi...</span>
+        </div>
+
+        <div class="destination-grid" id="catalogGrid"></div>
+
+        <div class="load-more-wrap">
+          <button id="loadMoreBtn" class="btn-outline" type="button">Muat Lebih Banyak</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/images/logo-desaku-ai.png" alt="DESAKU AI" style="height: 38px; width: auto;" />
+      </a>
+      <span>Platform informasi dan eksplorasi wisata Provinsi Lampung.</span>
+      <span>© 2026 DESAKU AI</span>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="favoritesModal" role="dialog" aria-modal="true" aria-labelledby="favModalTitle">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="favModalTitle">Wisata Favorit Saya</h3>
+        <button class="icon-btn" id="closeFavModal" aria-label="Tutup">×</button>
+      </div>
+      <div id="favoritesList"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/data-wisata.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/wisata.js"></script>
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DESAKU AI — Jelajahi pesona wisata Provinsi Lampung." />
+  <title>DESAKU AI — Jelajahi Pesona Wisata Lampung</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/images/logo-desaku-ai.png" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="DESAKU AI Beranda">
+      <img src="assets/images/logo-desaku-ai.png" alt="DESAKU AI" style="height: 44px; width: auto;" />
+    </a>
+    <nav class="desktop-nav" aria-label="Navigasi utama">
+      <a class="active" href="index.html">Beranda</a>
+      <a class="" href="wisata.html">Jelajahi Wisata</a>
+      <a href="index.html#kategori">Kategori</a>
+      <a href="index.html#tentang">Tentang Kami</a>
+      <a href="index.html#kontak">Kontak</a>
+    </nav>
+    <div class="top-actions">
+      <button class="icon-btn" id="favoriteShortcut" aria-label="Lihat wisata favorit">♡<span class="favorite-count" id="favoriteCount">0</span></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+    </div>
+  </header>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Navigasi mobile">
+    <a href="index.html">Beranda</a>
+    <a href="wisata.html">Jelajahi Wisata</a>
+    <a href="index.html#kategori">Kategori</a>
+    <a href="index.html#tentang">Tentang Kami</a>
+    <a href="index.html#kontak">Kontak</a>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <span class="eyebrow"><i></i> Platform Eksplorasi Wisata Provinsi Lampung</span>
+          <h1>Jelajahi Pesona Wisata Lampung</h1>
+          <p>Temukan keindahan alam, budaya, dan destinasi menarik di seluruh penjuru Lampung.</p>
+          <form class="search-box" id="heroSearchForm">
+            <span class="search-icon">⌕</span>
+            <input id="heroSearchInput" type="search" placeholder="Cari pantai, air terjun, atau kabupaten..." aria-label="Cari wisata">
+            <button type="submit" class="btn-primary">Cari Wisata</button>
+          </form>
+          <div class="hero-actions">
+            <a href="wisata.html" class="btn-light">Jelajahi Sekarang →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-top">
+          <div>
+            <span class="eyebrow">Inspirasi Perjalanan</span>
+            <h2>Sorotan & Promosi Wisata</h2>
+          </div>
+          <div class="slider-controls">
+            <button id="prevBanner" aria-label="Banner sebelumnya">←</button>
+            <button id="nextBanner" aria-label="Banner berikutnya">→</button>
+          </div>
+        </div>
+        <div class="banner-frame">
+          <img id="bannerImage" src="assets/images/banner1.png" alt="Banner wisata Lampung">
+          <div class="banner-shade"></div>
+          <div class="banner-caption">
+            <span id="bannerLabel">DESTINASI PILIHAN</span>
+            <h3 id="bannerTitle">Jelajahi Serunya Wisata di Kemiling</h3>
+            <p id="bannerDesc">Temukan beragam destinasi populer di Lampung.</p>
+            <a id="bannerLink" href="wisata.html" class="btn-light">Lihat Selengkapnya →</a>
+          </div>
+        </div>
+        <div class="banner-dots" id="bannerDots">
+          <button class="selected" aria-label="Banner 1"></button>
+          <button aria-label="Banner 2"></button>
+          <button aria-label="Banner 3"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-mint" id="kategori">
+      <div class="container">
+        <div class="section-top">
+          <div>
+            <span class="eyebrow">Pilih Sesuai Minatmu</span>
+            <h2>Kategori Wisata</h2>
+            <p class="section-desc">Klik salah satu kategori untuk langsung menampilkan destinasi yang sesuai di katalog.</p>
+          </div>
+        </div>
+        <div class="category-list" id="categoryList"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-top">
+          <div>
+            <span class="eyebrow">Pilihan Editor</span>
+            <h2>Rekomendasi Untukmu</h2>
+            <p class="section-desc">Geser ke samping untuk melihat lebih banyak destinasi pilihan.</p>
+          </div>
+          <a href="wisata.html" class="text-link">Lihat Semua Wisata →</a>
+        </div>
+        <div class="horizontal-scroll" id="recommendedGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section-cream">
+      <div class="container">
+        <div class="section-top">
+          <div>
+            <span class="eyebrow">Favorit Wisatawan</span>
+            <h2>Destinasi Populer</h2>
+            <p class="section-desc">Destinasi unggulan dari berbagai kabupaten dan kota di Provinsi Lampung.</p>
+          </div>
+          <a href="wisata.html" class="btn-primary">Lihat Semua Wisata →</a>
+        </div>
+        <div class="destination-grid" id="popularGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="informasi">
+      <div class="container">
+        <div class="section-top">
+          <div>
+            <span class="eyebrow">Wawasan Daerah</span>
+            <h2>Informasi Tambahan & Promosi</h2>
+            <p class="section-desc">Artikel pariwisata, informasi budaya Lampung, event wisata, dan promosi destinasi unggulan.</p>
+          </div>
+        </div>
+        <div class="info-grid" id="infoGrid"></div>
+        <div class="promo-grid" id="promoGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="region-banner">
+          <div>
+            <span class="eyebrow">Satu Provinsi, Banyak Cerita</span>
+            <h2>Jelajahi 15 Kabupaten & Kota di Lampung</h2>
+            <p>Mulai dari pesisir Pesawaran dan Tanggamus hingga perbukitan Lampung Barat. Temukan perjalanan berikutnya di katalog lengkap kami.</p>
+            <a href="wisata.html" class="btn-light">Buka Katalog Wisata →</a>
+          </div>
+          <div class="region-orbit">
+            <span>15</span>
+            <small>Kabupaten<br>& Kota</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-mint" id="tentang">
+      <div class="container two-col">
+        <div>
+          <span class="eyebrow">Tentang Kami</span>
+          <h2 style="font:800 30px/1.2 Manrope,sans-serif;margin:0 0 12px;">DESAKU AI untuk Wisata Lokal Lampung</h2>
+          <p style="font-size:14px;color:#55635a;line-height:1.8;margin:0;">
+            DESAKU AI adalah platform informasi digital yang dirancang untuk memudahkan masyarakat dan wisatawan menemukan destinasi wisata di seluruh penjuru Provinsi Lampung. Data disusun secara terstruktur agar mudah diperbarui dan dikembangkan.
+          </p>
+        </div>
+        <div class="contact-box" id="kontak">
+          <span class="eyebrow">Kontak</span>
+          <h3 style="margin:0 0 10px;font:700 18px Manrope,sans-serif;">Hubungi Pengelola DESAKU AI</h3>
+          <p>Untuk koreksi data destinasi, saran, atau penambahan tempat wisata baru di Lampung, silakan hubungi kami melalui:</p>
+          <p><b>Email:</b> info@desakuai.example</p>
+          <p><b>Lokasi:</b> Provinsi Lampung, Indonesia</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/images/logo-desaku-ai.png" alt="DESAKU AI" style="height: 38px; width: auto;" />
+      </a>
+      <span>Platform informasi dan eksplorasi wisata Provinsi Lampung.</span>
+      <span>© 2026 DESAKU AI</span>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="favoritesModal" role="dialog" aria-modal="true" aria-labelledby="favModalTitle">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="favModalTitle">Wisata Favorit Saya</h3>
+        <button class="icon-btn" id="closeFavModal" aria-label="Tutup">×</button>
+      </div>
+      <div id="favoritesList"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/data-wisata.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
