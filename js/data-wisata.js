@@ -1,10 +1,3 @@
-/**
- * Data terstruktur DESAKU AI — Provinsi Lampung.
- * Catatan keakuratan: Data yang belum terverifikasi (harga tiket, jam operasional,
- * rating, fasilitas detail, atau alamat lengkap) dibiarkan null / [] agar UI
- * menampilkan "Informasi belum tersedia".
- */
-
 const wilayahData = [
   "Bandar Lampung",
   "Lampung Selatan",
@@ -37,21 +30,21 @@ const kategoriData = [
 
 const bannerData = [
   {
-    gambar: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1400&q=80",
+    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyrcBOfIdv9jrxgzUqGZQ_XLOWhtM1t040jcQprDiEc0q-PM4shcFrgGE&s=10",
     label: "WISATA KEMILING",
     judul: "Jelajahi Serunya Wisata di Kemiling",
     deskripsi: "Temukan beragam destinasi populer mulai dari spot foto, pemandangan kota, hingga wahana seru keluarga di Bandar Lampung.",
     tautan: "wisata.html?wilayah=Bandar%20Lampung"
   },
   {
-    gambar: "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1400&q=80",
+    gambar: "https://www.rumah123.com/seo-cms/assets/wira_garden_5538c93300/wira_garden_5538c93300.jpg",
     label: "STAYCATION & VILLA",
     judul: "Pengalaman Menginap Nyaman & Asri",
     deskripsi: "Pilihan suasana penginapan yang tenang untuk menemani liburan bersama keluarga maupun pasangan di Lampung.",
     tautan: "wisata.html?kategori=Penginapan"
   },
   {
-    gambar: "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=1400&q=80",
+    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWpoAMjCrSN3cVSO4tRFB5YNVDlRPwrURjFoM8xx1ZYI7iPBaIP-C5WGE&s=10",
     label: "EVENT & BUDAYA",
     judul: "Ragam Acara & Potensi Lokal Lampung",
     deskripsi: "Ikuti kemeriahan festival budaya, pameran UMKM, dan kuliner nusantara di berbagai sudut Provinsi Lampung.",
