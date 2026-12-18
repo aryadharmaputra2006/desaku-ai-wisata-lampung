@@ -339,14 +339,14 @@ const artikelData = [
 const promoData = [
   {
     id: 1,
-    gambar: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1000&q=80",
+    gambar: "assets/images/cs1.png",
     judul: "Promo Wisata Lengkung Langit",
     lokasi: "Kemiling, Bandar Lampung",
     deskripsi: "Referensi promosi destinasi unggulan di kawasan Kemiling. Cek informasi terbaru langsung di lokasi."
   },
   {
     id: 2,
-    gambar: "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=1000&q=80",
+    gambar: "assets/images/cs2.png",
     judul: "Promo Camping Wira Garden",
     lokasi: "Kemiling, Bandar Lampung",
     deskripsi: "Inspirasi paket berkemah bernuansa alam. Verifikasi ketersediaan dan ketentuan langsung kepada pengelola."
