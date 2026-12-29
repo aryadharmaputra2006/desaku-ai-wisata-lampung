@@ -1337,3 +1337,11 @@ footer .brand img {
   background: var(--mint);
   transform: translateX(4px);
 }
+.fav-item img {
+  border-radius: 10px;
+  transition: transform 0.25s ease;
+}
+
+.fav-item:hover img {
+  transform: scale(1.06);
+}
