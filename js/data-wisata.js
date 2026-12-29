@@ -133,6 +133,32 @@ const wisataData = [
     populer: false,
      maps: "https://www.google.com/maps/search/?api=1&query=Taman+Kupu-Kupu+Gita+Persada"
   },
+  {
+    id: "5-BL",
+    nama: "Puncak Mas",
+    kategori: "Pegunungan",
+    kabupaten: "Bandar Lampung",
+    lokasi: "Kota Bandar Lampung, Lampung",
+    gambar: "assets/images/wisata/puncak-mas.jpg",
+    galeri: ["assets/images/wisata/puncak-mas.jpg"],
+    deskripsi: "Wisata perbukitan dengan pemandangan kota dari ketinggian.",
+    dayaTarik: ["Pemandangan kota", "Spot foto"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: false,
+    maps: "https://www.google.com/maps/search/?api=1&query=Puncak+Mas+Bandar+Lampung"
+  },
+
+
+
+  }
+
+
+
+
 
 
   // ==================== 2. LAMPUNG SELATAN (kode: LS) ====================
@@ -156,6 +182,7 @@ const wisataData = [
     populer: true,
     maps: "https://www.google.com/maps/search/?api=1&query=Menara+Siger+Lampung+Selatan"
   },
+
 
   // ==================== 3. LAMPUNG TIMUR (kode: LT) ====================
   {
