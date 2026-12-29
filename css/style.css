@@ -1308,3 +1308,21 @@ footer .brand img {
 }
 
 /* UI : DISUKAI DAN FOOTER */
+
+@keyframes modalPop {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.modal-box {
+  border-radius: 28px;
+  box-shadow: 0 30px 70px rgba(16, 53, 37, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  animation: modalPop 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
