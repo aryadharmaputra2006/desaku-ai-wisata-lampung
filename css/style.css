@@ -1267,3 +1267,9 @@ footer .brand img {
   transform: translateY(-4px);
   box-shadow: 0 8px 18px rgba(23, 76, 54, 0.16);
 }
+.gallery-thumb.active {
+  opacity: 1;
+  border-color: var(--green);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(23, 76, 54, 0.2);
+}
