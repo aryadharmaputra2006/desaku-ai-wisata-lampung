@@ -230,16 +230,18 @@ const wisataData = [
     kategori: "Penginapan",
     kabupaten: "Bandar Lampung",
     lokasi: "Kota Bandar Lampung, Lampung",
-    gambar: "assets/images/wisata/novotel-lampung.jpg",
-    galeri: ["assets/images/wisata/novotel-lampung.jpg"],
+    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpaRUN4THCChbvv-rILT6GWHWnOlh5fwyLHJmtXgg-3g&s=10",
+    galeri: ["https://m.ahstatic.com/is/image/accorhotels/6220-02:4by3?$1024_768$"],
+    ["https://img.cnt.traveloka.com/tvlk/apr-asset/rvN7CENfvyT2YVqT-7R6UjRIibYDnsWI+-nAv8mJ7GI=/38033/photos/86934863_XL.jpg?_src=imagekit&tr=c-at_max,fo-auto,h-203,q-80,w-300"],
     deskripsi: "Hotel di Bandar Lampung dengan pemandangan ke arah Teluk Lampung.",
     dayaTarik: ["Pemandangan teluk", "Tempat menginap keluarga"],
-    fasilitas: [],
+    fasilitas: [Renang & Relaksasi],[Restoran & Kafe],[Ruang Pertemuan & Acara],[Wi-Fi Gratis],[Parkir Tersedia],
     jamOperasional: null,
     hargaTiket: null,
     informasiTambahan: null,
     rating: null,
     populer: false,
+
 
 
 
