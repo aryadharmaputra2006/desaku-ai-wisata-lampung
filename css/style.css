@@ -1142,3 +1142,6 @@ footer .brand img {
 #loadMoreBtn:hover::before {
   left: 140%;
 }
+#loadMoreBtn:hover::after {
+  transform: translateY(3px);
+}
