@@ -1033,24 +1033,160 @@ footer .brand img {
 }
 
 /* JELAJAHI WISATA 4 : INFO HASIL */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes compassWobble {
+  0%, 100% { transform: rotate(-10deg); }
+  50% { transform: rotate(10deg); }
+}
 #catalogCount {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   background: var(--mint);
   color: var(--green-dark);
   font-weight: 700;
-  padding: 8px 16px;
+  font-size: 13px;
+  padding: 8px 18px;
   border-radius: 999px;
+  border: 1px solid rgba(107, 154, 115, 0.25);
+  box-shadow: var(--shadow-sm);
+  animation: fadeSlideUp 0.35s ease-out both;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+#catalogCount::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--green);
+}
+
+#catalogCount:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(23, 76, 54, 0.14);
 }
 #catalogGrid .empty-state {
   grid-column: 1 / -1;
   border: 2px dashed var(--green-light);
   border-radius: 24px;
-  padding: 48px 24px;
+  padding: 56px 24px;
   background: var(--cream);
+  text-align: center;
+  animation: fadeSlideUp 0.45s ease-out both;
 }
 #catalogGrid .empty-state::before {
   content: "🧭";
-  display: block;
-  font-size: 44px;
-  margin-bottom: 10px;
+  display: inline-block;
+  font-size: 48px;
+  margin-bottom: 12px;
+  animation: compassWobble 2.5s ease-in-out infinite;
+  transform-origin: center;
+}
+
+/* JELAJAHI WISATA 5 : Muat Lebih Banyak */
+#loadMoreBtn {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: linear-gradient(135deg, var(--green), var(--green2));
+  color: var(--white);
+  border: none;
+  border-radius: 999px;
+  padding: 15px 36px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(23, 76, 54, 0.25);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+/* Efek kilau cahaya saat hover */
+#loadMoreBtn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.25),
+    transparent
+  );
+  transform: skewX(-20deg);
+  transition: left 0.5s ease;
+}
+#loadMoreBtn::after {
+  content: "↓";
+  font-size: 16px;
+  transition: transform 0.25s ease;
+}
+#loadMoreBtn:hover {
+  background: linear-gradient(135deg, var(--green-dark), var(--green));
+  transform: translateY(-4px);
+  box-shadow: 0 16px 32px rgba(23, 76, 54, 0.32);
+}
+#loadMoreBtn:hover::before {
+  left: 140%;
+}
+#loadMoreBtn:hover::after {
+  transform: translateY(3px);
+}
+#loadMoreBtn:active {
+  transform: translateY(-1px) scale(0.98);
+  box-shadow: 0 6px 14px rgba(23, 76, 54, 0.22);
+}
+
+/* JELAJAHI WISATA 6 : ANIMASI */
+@keyframes muncul {
+  from {
+    opacity: 0;
+    transform: translateY(24px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+#catalogGrid .destination-card {
+  animation: muncul 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+  will-change: transform, opacity;
+}
+#catalogGrid .destination-card:nth-child(4n+1) { animation-delay: 0.04s; }
+#catalogGrid .destination-card:nth-child(4n+2) { animation-delay: 0.12s; }
+#catalogGrid .destination-card:nth-child(4n+3) { animation-delay: 0.2s; }
+#catalogGrid .destination-card:nth-child(4n+4) { animation-delay: 0.28s; }
+#catalogGrid .destination-card .card-image img {
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+#catalogGrid .destination-card:hover .card-image img {
+  transform: scale(1.07);
+}
+#catalogGrid .heart-btn {
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), color 0.2s ease;
+}
+
+#catalogGrid .heart-btn:hover {
+  transform: scale(1.18);
+}
+@media (prefers-reduced-motion: reduce) {
+  #catalogGrid .destination-card,
+  #catalogCount,
+  #catalogGrid .empty-state::before {
+    animation: none;
+  }
 }
