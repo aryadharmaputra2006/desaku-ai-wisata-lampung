@@ -1236,3 +1236,6 @@ footer .brand img {
 .desktop-nav a.active::after {
   display: none;
 }
+.desktop-nav a:active {
+  transform: scale(0.96);
+}
