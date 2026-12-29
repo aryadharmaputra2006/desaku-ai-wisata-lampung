@@ -159,7 +159,7 @@ const wisataData = [
     lokasi: "Kota Bandar Lampung, Lampung",S
     gambar: "https://img.cnt.traveloka.com/tvlk/blog/2024/07/Bukit-Sakura-Lampung_-Daya-Tarik-Harga-Tiket-Masuk-dan-Lokasinya.jpeg",
     galeri: ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy8u8WsQb-AKTKd0PVjr-tgAyqdhT35aqrfVyMJSUF-YlvqSquxZePfS8&s=10"],
-    deskripsi: "Destinasi perbukitan bernuansa taman sakura di Bandar Lampung.",
+    deskripsi: "taman wisata perbukitan bertema Jepang di Bandar Lampung yang terkenal dengan replika pohon sakura, spot foto bertema budaya, serta panorama kota dari ketinggian.",
     dayaTarik: ["Spot foto", "Pemandangan perbukitan"],
     fasilitas: [],
     jamOperasional: null,
