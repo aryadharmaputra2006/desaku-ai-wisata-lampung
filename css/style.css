@@ -1083,3 +1083,15 @@ footer .brand img {
   animation: fadeSlideUp 0.35s ease-out both;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
+#catalogCount::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--green);
+}
+
+#catalogCount:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(23, 76, 54, 0.14);
+}
