@@ -1295,3 +1295,14 @@ footer .brand img {
   box-shadow: var(--shadow);
   border-color: rgba(107, 154, 115, 0.35);
 }
+.tag-pill {
+  border-radius: 999px;
+  border: 1px solid rgba(107, 154, 115, 0.22);
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.tag-pill:hover {
+  background: var(--green);
+  color: var(--white);
+  transform: translateY(-2px);
+}
