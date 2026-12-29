@@ -1033,27 +1033,6 @@ footer .brand img {
 }
 
 /* JELAJAHI WISATA 4 : INFO HASIL */
-#catalogCount {
-  display: inline-block;
-  background: var(--mint);
-  color: var(--green-dark);
-  font-weight: 700;
-  padding: 8px 16px;
-  border-radius: 999px;
-}
-#catalogGrid .empty-state {
-  grid-column: 1 / -1;
-  border: 2px dashed var(--green-light);
-  border-radius: 24px;
-  padding: 48px 24px;
-  background: var(--cream);
-}
-#catalogGrid .empty-state::before {
-  content: "🧭";
-  display: block;
-  font-size: 44px;
-  margin-bottom: 10px;
-}
 @keyframes fadeSlideUp {
   from {
     opacity: 0;
@@ -1103,4 +1082,12 @@ footer .brand img {
   background: var(--cream);
   text-align: center;
   animation: fadeSlideUp 0.45s ease-out both;
+}
+#catalogGrid .empty-state::before {
+  content: "🧭";
+  display: inline-block;
+  font-size: 48px;
+  margin-bottom: 12px;
+  animation: compassWobble 2.5s ease-in-out infinite;
+  transform-origin: center;
 }
