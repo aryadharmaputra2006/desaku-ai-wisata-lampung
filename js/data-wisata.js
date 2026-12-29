@@ -209,9 +209,6 @@ const wisataData = [
 
 
 
-  }
-
-
 
 
 
@@ -269,6 +266,7 @@ const wisataData = [
     kabupaten: "Lampung Tengah",
     lokasi: "Kabupaten Lampung Tengah, Lampung",
     
+    
 
   },
 
@@ -281,10 +279,8 @@ const wisataData = [
     kategori: "Wisata Alam",
     kabupaten: "Lampung Barat",
     lokasi: "Perbatasan Lampung Barat dan Sumatera Selatan",
-    gambar: "https://disbudpar.okuselatankab.go.id/wp-content/uploads/sites/13/2025/02/ICON-DANAU-RANAU.jpg",
-    galeri: [
-      "https://disbudpar.okuselatankab.go.id/wp-content/uploads/sites/13/2025/02/ICON-DANAU-RANAU.jpg"
-    ],
+    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvv6LhQrRxjy2aJeXm3JdWjCTRYkJHqDK16xJWjgN-POnMOMR8eXqN1TM&s=10",
+    galeri: ["https://img.cnt.traveloka.com/tvlk/blog/2020/09/Danau-Ranau-shutterstock_1192053121.jpeg"],
     deskripsi: "Danau luas dengan latar perbukitan hijau yang menawarkan panorama alam menenangkan di wilayah barat Lampung.",
     dayaTarik: ["Danau luas berlatar perbukitan", "Suasana alam dataran tinggi"],
     fasilitas: [],
