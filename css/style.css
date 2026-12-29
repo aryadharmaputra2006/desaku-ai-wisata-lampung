@@ -1145,3 +1145,7 @@ footer .brand img {
 #loadMoreBtn:hover::after {
   transform: translateY(3px);
 }
+#loadMoreBtn:active {
+  transform: translateY(-1px) scale(0.98);
+  box-shadow: 0 6px 14px rgba(23, 76, 54, 0.22);
+}
