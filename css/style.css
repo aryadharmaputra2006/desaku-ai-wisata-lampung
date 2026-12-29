@@ -1169,3 +1169,10 @@ footer .brand img {
 #catalogGrid .destination-card:nth-child(4n+2) { animation-delay: 0.12s; }
 #catalogGrid .destination-card:nth-child(4n+3) { animation-delay: 0.2s; }
 #catalogGrid .destination-card:nth-child(4n+4) { animation-delay: 0.28s; }
+#catalogGrid .destination-card .card-image img {
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+#catalogGrid .destination-card:hover .card-image img {
+  transform: scale(1.07);
+}
