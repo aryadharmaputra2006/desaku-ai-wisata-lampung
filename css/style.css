@@ -1064,3 +1064,7 @@ footer .brand img {
     transform: translateY(0);
   }
 }
+@keyframes compassWobble {
+  0%, 100% { transform: rotate(-10deg); }
+  50% { transform: rotate(10deg); }
+}
