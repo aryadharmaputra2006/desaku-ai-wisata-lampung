@@ -2,7 +2,8 @@
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => document.querySelectorAll(s);
 
-let favorites = JSON.parse(localStorage.getItem('desaku-favorites') || '[]');
+let favorites = JSON.parse(localStorage.getItem('desaku-favorites') || '[]')
+  .filter((x) => typeof x === 'string');
 
 function saveFavorites() {
   localStorage.setItem('desaku-favorites', JSON.stringify(favorites));
@@ -15,7 +16,7 @@ function updateFavoriteCount() {
 }
 
 function toggleFavorite(id) {
-  const numId = Number(id);
+  const numId = String(id);
   const exists = favorites.includes(numId);
   favorites = exists ? favorites.filter((x) => x !== numId) : [...favorites, numId];
   saveFavorites();

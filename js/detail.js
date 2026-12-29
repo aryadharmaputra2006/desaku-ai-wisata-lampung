@@ -1,7 +1,7 @@
 /* DESAKU AI — Halaman Detail Destinasi (detail.html) */
 document.addEventListener('DOMContentLoaded', () => {
   const params = new URLSearchParams(window.location.search);
-  const id = Number(params.get('id'));
+  const id = params.get('id');
   const item = wisataData.find((w) => w.id === id);
   const container = $('#detailContent');
 

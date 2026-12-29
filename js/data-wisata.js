@@ -53,208 +53,9 @@ const bannerData = [
 ];
 
 const wisataData = [
+// ==================== 1. BANDAR LAMPUNG (kode: BL) ====================
   {
-    id: 1,
-    nama: "Pulau Pahawang",
-    kategori: "Pantai",
-    kabupaten: "Pesawaran",
-    lokasi: "Kabupaten Pesawaran, Lampung",
-    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-dh31kAkvPKbQ7R4xNswlL_dpZxzTYTor1p2NjjDDqg&s=10",
-    galeri: [
-      "https://fantastrip.id/wp-content/uploads/2-64.png"
-    ],
-    deskripsi: "Destinasi bahari populer di Pesawaran yang dikenal dengan panorama pulau dan pengalaman wisata laut.",
-    dayaTarik: ["Panorama pulau tropis", "Wisata bahari dan laut", "Pemandangan pesisir"],
-    fasilitas: [],
-    jamOperasional: null,
-    hargaTiket: 150000,
-    informasiTambahan: "Akses penyeberangan umumnya melalui Dermaga Ketapang. Pastikan memeriksa kondisi cuaca sebelum berangkat.",
-    rating: null,
-    populer: true,
-    maps: "https://www.google.com/maps/search/?api=1&query=Pulau+Pahawang+Pesawaran+Lampung"
-  },
-  {
-    id: 2,
-    nama: "Teluk Kiluan",
-    kategori: "Pantai",
-    kabupaten: "Tanggamus",
-    lokasi: "Kabupaten Tanggamus, Lampung",
-    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNmkFya_tLH4e2ChkyDd3V-lg44yztUa95PAiagVJ1Gw&s=10",
-    galeri: [
-      "https://mitra.boatria.com/assets/customers/878-wijayaboatria/c6c7c6188c23af764a0490703864629d.jpg"
-    ],
-    deskripsi: "Kawasan teluk dengan lanskap pesisir dan perbukitan yang memikat di Kabupaten Tanggamus.",
-    dayaTarik: ["Lanskap teluk dan perbukitan", "Suasana pesisir yang asri"],
-    fasilitas: [],
-    jamOperasional: null,
-    hargaTiket: null,
-    informasiTambahan: "Disarankan menggunakan kendaraan yang prima karena kontur jalan perbukitan.",
-    rating: null,
-    populer: true,
-    maps: "https://www.google.com/maps/search/?api=1&query=Teluk+Kiluan+Tanggamus+Lampung"
-  },
-  {
-    id: 3,
-    nama: "Pantai Gigi Hiu",
-    kategori: "Pantai",
-    kabupaten: "Tanggamus",
-    lokasi: "Kabupaten Tanggamus, Lampung",
-    gambar: "https://www.oscarliving.co.id/cdn/shop/articles/gigi-hiu-destinasi-unik-di-lampung-535548_1200x848.jpg?v=1712772203",
-    galeri: [
-      "https://www.oscarliving.co.id/cdn/shop/articles/gigi-hiu-destinasi-unik-di-lampung-535548_1200x848.jpg?v=1712772203"
-    ],
-    deskripsi: "Pantai dengan formasi batu karang tajam yang unik, menjadi daya tarik utama fotografi dan pemandangan pesisir.",
-    dayaTarik: ["Formasi batu karang unik", "Spot fotografi matahari terbit dan terbenam"],
-    fasilitas: [],
-    jamOperasional: null,
-    hargaTiket: null,
-    informasiTambahan: "Berhati-hatilah terhadap ombak besar dan bebatuan licin di sekitar pantai.",
-    rating: null,
-    populer: true,
-    maps: "https://www.google.com/maps/search/?api=1&query=Pantai+Gigi+Hiu+Tanggamus+Lampung"
-  },
-  {
-    id: 4,
-    nama: "Taman Nasional Way Kambas",
-    kategori: "Wisata Alam",
-    kabupaten: "Lampung Timur",
-    lokasi: "Kabupaten Lampung Timur, Lampung",
-    gambar: "https://img.cnt.traveloka.com/tvlk/blog/2022/11/Taman-Nasional-Way-Kambas-Shutterstock.jpg?tr=q-70,c-at_max,w-1000,h-600",
-    galeri: [
-      "https://img.cnt.traveloka.com/tvlk/blog/2022/11/Taman-Nasional-Way-Kambas-Shutterstock.jpg?tr=q-70,c-at_max,w-1000,h-600"
-    ],
-    deskripsi: "Kawasan konservasi alam yang menjadi salah satu tujuan wisata edukasi dan pelestarian satwa ikonik di Provinsi Lampung.",
-    dayaTarik: ["Kawasan konservasi alam", "Wisata edukasi satwa"],
-    fasilitas: [],
-    jamOperasional: null,
-    hargaTiket: null,
-    informasiTambahan: "Cek jadwal kunjungan resmi dan aturan kawasan konservasi sebelum berkunjung.",
-    rating: null,
-    populer: true,
-    maps: "https://www.google.com/maps/search/?api=1&query=Taman+Nasional+Way+Kambas+Lampung+Timur"
-  },
-  {
-    id: 5,
-    nama: "Pantai Mutun",
-    kategori: "Pantai",
-    kabupaten: "Pesawaran",
-    lokasi: "Kabupaten Pesawaran, Lampung",
-    gambar: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=80",
-    galeri: [
-      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=80"
-    ],
-    deskripsi: "Destinasi pantai keluarga di pesisir Pesawaran yang mudah dijangkau dari pusat Kota Bandar Lampung.",
-    dayaTarik: ["Akses mudah dari Bandar Lampung", "Suasana pantai yang ramah keluarga"],
-    fasilitas: [],
-    jamOperasional: null,
-    hargaTiket: null,
-    informasiTambahan: null,
-    rating: null,
-    populer: false,
-    maps: "https://www.google.com/maps/search/?api=1&query=Pantai+Mutun+Pesawaran+Lampung"
-  },
-  {
-    id: 6,
-    nama: "Pantai Sari Ringgung",
-    kategori: "Pantai",
-    kabupaten: "Pesawaran",
-    lokasi: "Kabupaten Pesawaran, Lampung",
-    gambar: "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0c/89/97/b5/img-20160815-055745-largejpg.jpg?w=1200&h=-1&s=1",
-    galeri: [
-      "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0c/89/97/b5/img-20160815-055745-largejpg.jpg?w=1200&h=-1&s=1"
-    ],
-    deskripsi: "Salah satu tujuan wisata pantai favorit di kawasan Pesawaran dengan hamparan pesisir yang luas.",
-    dayaTarik: ["Pemandangan laut lepas", "Area rekreasi pantai"],
-    fasilitas: [],
-    jamOperasional: null,
-    hargaTiket: null,
-    informasiTambahan: null,
-    rating: null,
-    populer: false,
-    maps: "https://www.google.com/maps/search/?api=1&query=Pantai+Sari+Ringgung+Pesawaran+Lampung"
-  },
-  {
-    id: 7,
-    nama: "Air Terjun Way Lalaan",
-    kategori: "Air Terjun",
-    kabupaten: "Tanggamus",
-    lokasi: "Kabupaten Tanggamus, Lampung",
-    gambar: "https://img.cnt.traveloka.com/tvlk/blog/2024/12/ClOOU3sm-shutterstock_1171222390.jpg",
-    galeri: [
-      "https://img.cnt.traveloka.com/tvlk/blog/2024/12/ClOOU3sm-shutterstock_1171222390.jpg"
-    ],
-    deskripsi: "Destinasi air terjun alami dengan suasana pegunungan yang sejuk dan asri di Kabupaten Tanggamus.",
-    dayaTarik: ["Air terjun alami", "Udara sejuk dan lingkungan hijau"],
-    fasilitas: [],
-    jamOperasional: null,
-    hargaTiket: null,
-    informasiTambahan: null,
-    rating: null,
-    populer: true,
-    maps: "https://www.google.com/maps/search/?api=1&query=Air+Terjun+Way+Lalaan+Tanggamus+Lampung"
-  },
-  {
-    id: 8,
-    nama: "Danau Ranau",
-    kategori: "Wisata Alam",
-    kabupaten: "Lampung Barat",
-    lokasi: "Perbatasan Lampung Barat dan Sumatera Selatan",
-    gambar: "https://disbudpar.okuselatankab.go.id/wp-content/uploads/sites/13/2025/02/ICON-DANAU-RANAU.jpg",
-    galeri: [
-      "https://disbudpar.okuselatankab.go.id/wp-content/uploads/sites/13/2025/02/ICON-DANAU-RANAU.jpg"
-    ],
-    deskripsi: "Danau luas dengan latar perbukitan hijau yang menawarkan panorama alam menenangkan di wilayah barat Lampung.",
-    dayaTarik: ["Danau luas berlatar perbukitan", "Suasana alam dataran tinggi"],
-    fasilitas: [],
-    jamOperasional: null,
-    hargaTiket: null,
-    informasiTambahan: null,
-    rating: null,
-    populer: true,
-    maps: "https://www.google.com/maps/search/?api=1&query=Danau+Ranau+Lampung+Barat"
-  },
-  {
-    id: 9,
-    nama: "Pantai Tanjung Setia",
-    kategori: "Pantai",
-    kabupaten: "Pesisir Barat",
-    lokasi: "Kabupaten Pesisir Barat, Lampung",
-    gambar: "https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=1000&q=80",
-    galeri: [
-      "https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=1000&q=80"
-    ],
-    deskripsi: "Pantai di pesisir barat Lampung yang dikenal luas sebagai salah satu tujuan selancar dan wisata bahari.",
-    dayaTarik: ["Ombak pesisir barat", "Suasana pantai alami"],
-    fasilitas: [],
-    jamOperasional: null,
-    hargaTiket: null,
-    informasiTambahan: null,
-    rating: null,
-    populer: false,
-    maps: "https://www.google.com/maps/search/?api=1&query=Pantai+Tanjung+Setia+Pesisir+Barat+Lampung"
-  },
-  {
-    id: 10,
-    nama: "Menara Siger",
-    kategori: "Budaya",
-    kabupaten: "Lampung Selatan",
-    lokasi: "Kabupaten Lampung Selatan, Lampung",
-    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvBlgCQn6zbnN_J4E8h0v37Kq5Uj7nr1sCE0CYru6TQA&s=10",
-    galeri: [
-      "https://pariwisatalamsel.com/wisata/menara-siger"
-    ],
-    deskripsi: "Landmark ikonik Provinsi Lampung di kawasan Bakauheni yang merepresentasikan identitas budaya daerah.",
-    dayaTarik: ["Ikon budaya Provinsi Lampung", "Pemandangan kawasan pelabuhan dan selat"],
-    fasilitas: [],
-    jamOperasional: null,
-    hargaTiket: null,
-    informasiTambahan: null,
-    rating: null,
-    populer: true,
-    maps: "https://www.google.com/maps/search/?api=1&query=Menara+Siger+Lampung+Selatan"
-  },
-  {
-    id: 11,
+    id: "1-BL",
     nama: "Lembah Hijau",
     kategori: "Edukasi",
     kabupaten: "Bandar Lampung",
@@ -274,7 +75,7 @@ const wisataData = [
     maps: "https://www.google.com/maps/search/?api=1&query=Lembah+Hijau+Bandar+Lampung"
   },
   {
-    id: 12,
+    id: "2-BL",
     nama: "Rainbow Slide Kemiling",
     kategori: "Edukasi",
     kabupaten: "Bandar Lampung",
@@ -294,7 +95,7 @@ const wisataData = [
     maps: "https://www.google.com/maps/search/?api=1&query=Rainbow+Slide+Kemiling+Bandar+Lampung"
   },
   {
-    id: 13,
+    id: "3-BL",
     nama: "Saung Agro Wisata",
     kategori: "Pegunungan",
     kabupaten: "Bandar Lampung",
@@ -314,8 +115,54 @@ const wisataData = [
     maps: "https://www.google.com/maps/search/?api=1&query=Saung+Agro+Wisata+Bandar+Lampung"
 
   },
+
+  // ==================== 2. LAMPUNG SELATAN (kode: LS) ====================
   {
-    id: 14,
+    id: "1-LS",
+    nama: "Menara Siger",
+    kategori: "Budaya",
+    kabupaten: "Lampung Selatan",
+    lokasi: "Kabupaten Lampung Selatan, Lampung",
+    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvBlgCQn6zbnN_J4E8h0v37Kq5Uj7nr1sCE0CYru6TQA&s=10",
+    galeri: [
+      "https://pariwisatalamsel.com/wisata/menara-siger"
+    ],
+    deskripsi: "Landmark ikonik Provinsi Lampung di kawasan Bakauheni yang merepresentasikan identitas budaya daerah.",
+    dayaTarik: ["Ikon budaya Provinsi Lampung", "Pemandangan kawasan pelabuhan dan selat"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: true,
+    maps: "https://www.google.com/maps/search/?api=1&query=Menara+Siger+Lampung+Selatan"
+  },
+
+  // ==================== 3. LAMPUNG TIMUR (kode: LT) ====================
+  {
+    id: "1-LT",
+    nama: "Taman Nasional Way Kambas",
+    kategori: "Wisata Alam",
+    kabupaten: "Lampung Timur",
+    lokasi: "Kabupaten Lampung Timur, Lampung",
+    gambar: "https://img.cnt.traveloka.com/tvlk/blog/2022/11/Taman-Nasional-Way-Kambas-Shutterstock.jpg?tr=q-70,c-at_max,w-1000,h-600",
+    galeri: [
+      "https://img.cnt.traveloka.com/tvlk/blog/2022/11/Taman-Nasional-Way-Kambas-Shutterstock.jpg?tr=q-70,c-at_max,w-1000,h-600"
+    ],
+    deskripsi: "Kawasan konservasi alam yang menjadi salah satu tujuan wisata edukasi dan pelestarian satwa ikonik di Provinsi Lampung.",
+    dayaTarik: ["Kawasan konservasi alam", "Wisata edukasi satwa"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: "Cek jadwal kunjungan resmi dan aturan kawasan konservasi sebelum berkunjung.",
+    rating: null,
+    populer: true,
+    maps: "https://www.google.com/maps/search/?api=1&query=Taman+Nasional+Way+Kambas+Lampung+Timur"
+  },
+
+  // ==================== 4. LAMPUNG TENGAH (kode: LTG) ====================
+  {
+    id: "1-LTG",
     nama: "Nuwo Balak",
     kategori: "Budaya",
     kabupaten: "Lampung Tengah",
@@ -344,11 +191,197 @@ const wisataData = [
     maps: "https://www.google.com/maps/search/?api=1&query=Taman+Kupu-Kupu+Gita+Persada"
   },
 
+<<<<<<< HEAD
 
 
   
 
   
+=======
+  },
+
+  // ==================== 5. LAMPUNG UTARA (kode: LU) ====================
+
+  // ==================== 6. LAMPUNG BARAT (kode: LB) ====================
+  {
+    id: "1-LB",
+    nama: "Danau Ranau",
+    kategori: "Wisata Alam",
+    kabupaten: "Lampung Barat",
+    lokasi: "Perbatasan Lampung Barat dan Sumatera Selatan",
+    gambar: "https://disbudpar.okuselatankab.go.id/wp-content/uploads/sites/13/2025/02/ICON-DANAU-RANAU.jpg",
+    galeri: [
+      "https://disbudpar.okuselatankab.go.id/wp-content/uploads/sites/13/2025/02/ICON-DANAU-RANAU.jpg"
+    ],
+    deskripsi: "Danau luas dengan latar perbukitan hijau yang menawarkan panorama alam menenangkan di wilayah barat Lampung.",
+    dayaTarik: ["Danau luas berlatar perbukitan", "Suasana alam dataran tinggi"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: true,
+    maps: "https://www.google.com/maps/search/?api=1&query=Danau+Ranau+Lampung+Barat"
+  },
+
+  // ==================== 7. TANGGAMUS (kode: TG) ====================
+  {
+    id: "1-TG",
+    nama: "Teluk Kiluan",
+    kategori: "Pantai",
+    kabupaten: "Tanggamus",
+    lokasi: "Kabupaten Tanggamus, Lampung",
+    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNmkFya_tLH4e2ChkyDd3V-lg44yztUa95PAiagVJ1Gw&s=10",
+    galeri: [
+      "https://mitra.boatria.com/assets/customers/878-wijayaboatria/c6c7c6188c23af764a0490703864629d.jpg"
+    ],
+    deskripsi: "Kawasan teluk dengan lanskap pesisir dan perbukitan yang memikat di Kabupaten Tanggamus.",
+    dayaTarik: ["Lanskap teluk dan perbukitan", "Suasana pesisir yang asri"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: "Disarankan menggunakan kendaraan yang prima karena kontur jalan perbukitan.",
+    rating: null,
+    populer: true,
+    maps: "https://www.google.com/maps/search/?api=1&query=Teluk+Kiluan+Tanggamus+Lampung"
+  },
+  {
+    id: "2-TG",
+    nama: "Pantai Gigi Hiu",
+    kategori: "Pantai",
+    kabupaten: "Tanggamus",
+    lokasi: "Kabupaten Tanggamus, Lampung",
+    gambar: "https://www.oscarliving.co.id/cdn/shop/articles/gigi-hiu-destinasi-unik-di-lampung-535548_1200x848.jpg?v=1712772203",
+    galeri: [
+      "https://www.oscarliving.co.id/cdn/shop/articles/gigi-hiu-destinasi-unik-di-lampung-535548_1200x848.jpg?v=1712772203"
+    ],
+    deskripsi: "Pantai dengan formasi batu karang tajam yang unik, menjadi daya tarik utama fotografi dan pemandangan pesisir.",
+    dayaTarik: ["Formasi batu karang unik", "Spot fotografi matahari terbit dan terbenam"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: "Berhati-hatilah terhadap ombak besar dan bebatuan licin di sekitar pantai.",
+    rating: null,
+    populer: true,
+    maps: "https://www.google.com/maps/search/?api=1&query=Pantai+Gigi+Hiu+Tanggamus+Lampung"
+  },
+  {
+    id: "3-TG",
+    nama: "Air Terjun Way Lalaan",
+    kategori: "Air Terjun",
+    kabupaten: "Tanggamus",
+    lokasi: "Kabupaten Tanggamus, Lampung",
+    gambar: "https://img.cnt.traveloka.com/tvlk/blog/2024/12/ClOOU3sm-shutterstock_1171222390.jpg",
+    galeri: [
+      "https://img.cnt.traveloka.com/tvlk/blog/2024/12/ClOOU3sm-shutterstock_1171222390.jpg"
+    ],
+    deskripsi: "Destinasi air terjun alami dengan suasana pegunungan yang sejuk dan asri di Kabupaten Tanggamus.",
+    dayaTarik: ["Air terjun alami", "Udara sejuk dan lingkungan hijau"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: true,
+    maps: "https://www.google.com/maps/search/?api=1&query=Air+Terjun+Way+Lalaan+Tanggamus+Lampung"
+  },
+
+  // ==================== 8. PESAWARAN (kode: PS) ====================
+  {
+    id: "1-PS",
+    nama: "Pulau Pahawang",
+    kategori: "Pantai",
+    kabupaten: "Pesawaran",
+    lokasi: "Kabupaten Pesawaran, Lampung",
+    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-dh31kAkvPKbQ7R4xNswlL_dpZxzTYTor1p2NjjDDqg&s=10",
+    galeri: [
+      "https://fantastrip.id/wp-content/uploads/2-64.png"
+    ],
+    deskripsi: "Destinasi bahari populer di Pesawaran yang dikenal dengan panorama pulau dan pengalaman wisata laut.",
+    dayaTarik: ["Panorama pulau tropis", "Wisata bahari dan laut", "Pemandangan pesisir"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: 150000,
+    informasiTambahan: "Akses penyeberangan umumnya melalui Dermaga Ketapang. Pastikan memeriksa kondisi cuaca sebelum berangkat.",
+    rating: null,
+    populer: true,
+    maps: "https://www.google.com/maps/search/?api=1&query=Pulau+Pahawang+Pesawaran+Lampung"
+  },
+  {
+    id: "2-PS",
+    nama: "Pantai Mutun",
+    kategori: "Pantai",
+    kabupaten: "Pesawaran",
+    lokasi: "Kabupaten Pesawaran, Lampung",
+    gambar: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=80",
+    galeri: [
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=80"
+    ],
+    deskripsi: "Destinasi pantai keluarga di pesisir Pesawaran yang mudah dijangkau dari pusat Kota Bandar Lampung.",
+    dayaTarik: ["Akses mudah dari Bandar Lampung", "Suasana pantai yang ramah keluarga"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: false,
+    maps: "https://www.google.com/maps/search/?api=1&query=Pantai+Mutun+Pesawaran+Lampung"
+  },
+  {
+    id: "3-PS",
+    nama: "Pantai Sari Ringgung",
+    kategori: "Pantai",
+    kabupaten: "Pesawaran",
+    lokasi: "Kabupaten Pesawaran, Lampung",
+    gambar: "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0c/89/97/b5/img-20160815-055745-largejpg.jpg?w=1200&h=-1&s=1",
+    galeri: [
+      "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0c/89/97/b5/img-20160815-055745-largejpg.jpg?w=1200&h=-1&s=1"
+    ],
+    deskripsi: "Salah satu tujuan wisata pantai favorit di kawasan Pesawaran dengan hamparan pesisir yang luas.",
+    dayaTarik: ["Pemandangan laut lepas", "Area rekreasi pantai"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: false,
+    maps: "https://www.google.com/maps/search/?api=1&query=Pantai+Sari+Ringgung+Pesawaran+Lampung"
+  },
+
+  // ==================== 9. PRINGSEWU (kode: PRW) ====================
+
+  // ==================== 10. MESUJI (kode: MS) ====================
+
+  // ==================== 11. TULANG BAWANG (kode: TB) ====================
+
+  // ==================== 12. TULANG BAWANG BARAT (kode: TBB) ====================
+
+  // ==================== 13. WAY KANAN (kode: WK) ====================
+
+  // ==================== 14. PESISIR BARAT (kode: PB) ====================
+  {
+    id: "1-PB",
+    nama: "Pantai Tanjung Setia",
+    kategori: "Pantai",
+    kabupaten: "Pesisir Barat",
+    lokasi: "Kabupaten Pesisir Barat, Lampung",
+    gambar: "https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=1000&q=80",
+    galeri: [
+      "https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=1000&q=80"
+    ],
+    deskripsi: "Pantai di pesisir barat Lampung yang dikenal luas sebagai salah satu tujuan selancar dan wisata bahari.",
+    dayaTarik: ["Ombak pesisir barat", "Suasana pantai alami"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: false,
+    maps: "https://www.google.com/maps/search/?api=1&query=Pantai+Tanjung+Setia+Pesisir+Barat+Lampung"
+  },
+
+  // ==================== 15. METRO (kode: MT) ====================
+>>>>>>> 0d77c4352b259bbc7a5217f06822125df1e0fea1
 ];
 
 const artikelData = [
