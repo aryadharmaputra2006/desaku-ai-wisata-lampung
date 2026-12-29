@@ -1326,3 +1326,14 @@ footer .brand img {
   border: 1px solid rgba(255, 255, 255, 0.6);
   animation: modalPop 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
+.fav-item {
+  border-radius: 14px;
+  padding: 10px 12px;
+  border-bottom-color: rgba(23, 76, 54, 0.08);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.fav-item:hover {
+  background: var(--mint);
+  transform: translateX(4px);
+}
