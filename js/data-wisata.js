@@ -265,10 +265,26 @@ const wisataData = [
     kategori: "Budaya",
     kabupaten: "Lampung Tengah",
     lokasi: "Kabupaten Lampung Tengah, Lampung",
-    
-    
+    gambar: "https://image.popbela.com/post/20201026/nuwo-sesat-lampung-64987939b41b4230426dbbefe406b1a8.jpg",
+    galeri: ["https://image.popbela.com/post/20201026/rumah-nuwo-sesat-10ca6412c48ee299e06198a0a6a49a47.png"],
+    deskripsi: "Nuwo Balak merupakan rumah adat tradisional Lampung yang menjadi salah satu simbol kebudayaan dan identitas masyarakat Lampung Tengah.",
+    dayaTarik: [
+      "Arsitektur rumah adat Lampung",
+      "Wisata edukasi budaya",
+      "Pengenalan tradisi masyarakat Lampung",
+      "Nilai sejarah dan budaya lokal"
+    ],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: "Pastikan jadwal kunjungan dan izin masuk terlebih dahulu sebelum berkunjung.",
+    rating: null,
+    populer: true,
+    maps: "https://www.google.com/maps/search/?api=1&query=Nuwo+Balak+Gunung+Sugih+Lampung+Tengah"
+},
 
-  },
+
+    
 
   // ==================== 5. LAMPUNG UTARA (kode: LU) ====================
 
