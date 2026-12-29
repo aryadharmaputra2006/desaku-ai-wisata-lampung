@@ -1222,3 +1222,17 @@ footer .brand img {
   color: var(--green-dark);
   transform: translateY(-1px);
 }
+.desktop-nav a.active {
+  background: linear-gradient(135deg, var(--green), var(--green2));
+  color: var(--white);
+  box-shadow: 0 6px 16px rgba(23, 76, 54, 0.22);
+}
+
+.desktop-nav a.active:hover {
+  background: linear-gradient(135deg, var(--green-dark), var(--green));
+  color: var(--white);
+}
+
+.desktop-nav a.active::after {
+  display: none;
+}
