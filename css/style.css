@@ -1246,3 +1246,14 @@ footer .brand img {
 
 /* UI : DETAIL WISATA */
 
+.detail-hero-img {
+  border-radius: 28px;
+  box-shadow: var(--shadow);
+  animation: fadeSlideUp 0.5s ease-out both;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+}
+
+.detail-hero-img:hover {
+  transform: scale(1.015);
+  box-shadow: 0 24px 54px rgba(23, 76, 54, 0.14);
+}
