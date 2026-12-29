@@ -987,3 +987,25 @@ footer .brand img {
 .page-header .eyebrow { color: #d8f0dc; }
 .page-header h1 { color: var(--white); margin: 14px 0 10px; }
 .page-header p { color: rgba(255, 255, 255, 0.85); margin: 0 auto; }
+
+/* jelajahi wisata 2 : Filter */
+.catalog-toolbar {
+  border-radius: 24px;
+  box-shadow: var(--shadow);
+}
+.catalog-toolbar .field-input,
+.catalog-toolbar .field-select {
+  border-radius: 999px;
+  background: var(--cream);
+}
+.catalog-toolbar .btn-outline { border-radius: 999px; }
+.filter-chips .chip {
+  border-radius: 999px;
+  padding: 10px 18px;
+  transition: 0.25s;
+}
+.filter-chips .chip:hover,
+.filter-chips .chip.active {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(23, 76, 54, 0.25);
+}
