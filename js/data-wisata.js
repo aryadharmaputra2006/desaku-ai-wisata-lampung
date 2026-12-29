@@ -162,7 +162,7 @@ const wisataData = [
     deskripsi: "taman wisata perbukitan bertema Jepang di Bandar Lampung yang terkenal dengan replika pohon sakura, spot foto bertema budaya, serta panorama kota dari ketinggian.",
     dayaTarik: ["Spot foto", "Pemandangan perbukitan"],
     fasilitas: [],
-    jamOperasional: null,
+    jamOperasional: 08.00–21.00 WIB,
     hargaTiket: null,
     informasiTambahan: null,
     rating: null,
