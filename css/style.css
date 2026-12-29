@@ -1095,3 +1095,12 @@ footer .brand img {
   transform: translateY(-2px);
   box-shadow: 0 8px 18px rgba(23, 76, 54, 0.14);
 }
+#catalogGrid .empty-state {
+  grid-column: 1 / -1;
+  border: 2px dashed var(--green-light);
+  border-radius: 24px;
+  padding: 56px 24px;
+  background: var(--cream);
+  text-align: center;
+  animation: fadeSlideUp 0.45s ease-out both;
+}
