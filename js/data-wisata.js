@@ -121,9 +121,9 @@ const wisataData = [
     kategori: "Edukasi",
     kabupaten: "Bandar Lampung",
     lokasi: "Kota Bandar Lampung, Lampung",
-    gambar: "assets/images/wisata/gita-persada.jpg",
-    galeri: ["assets/images/wisata/gita-persada.jpg"],
-    deskripsi: "Taman konservasi kupu-kupu di kawasan Kemiling.",
+    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlIXl3j57Wkfe8S2_Daccr5NQ8yjOZJuCKbLvSZ29D7Q&s=10",
+    galeri: ["https://dynamic-media-cdn.tripadvisor.com/media/photo-o/08/cf/a2/1f/butterfly-02.jpg?w=1200&h=-1&s=1"],
+    deskripsi: "Taman edukasi yang menampilkan berbagai spesies kupu-kupu dan memberikan pengalaman belajar tentang siklus hidup serangga",
     dayaTarik: ["Konservasi kupu-kupu", "Wisata edukasi"],
     fasilitas: [],
     jamOperasional: null,
@@ -133,6 +133,87 @@ const wisataData = [
     populer: false,
      maps: "https://www.google.com/maps/search/?api=1&query=Taman+Kupu-Kupu+Gita+Persada"
   },
+  {
+    id: "5-BL",
+    nama: "Puncak Mas",
+    kategori: "Pegunungan",
+    kabupaten: "Bandar Lampung",
+    lokasi: "Kota Bandar Lampung, Lampung",
+    gambar: "https://dispar.bandarlampungkota.go.id/images/destinasi/721_puncal.jpg",
+    galeri: ["https://static.promediateknologi.id/crop/0x0:0x0/1200x0/webp/photo/p1/967/2023/12/29/puncak-mas-lampung-1834727416.jpg"],
+    deskripsi: "sebuah taman puncak bukit di Sukadanaham, Tanjung Karang Barat, Bandar LampungMenawarkan pemandangan panorama cakrawala kota dan Teluk Lampung",
+    dayaTarik: ["Pemandangan kota", "Spot foto"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: false,
+    maps: "https://www.google.com/maps/search/?api=1&query=Puncak+Mas+Bandar+Lampung"
+  },
+  {
+    id: "6-BL",
+    nama: "Bukit Sakura",
+    kategori: "Pegunungan",
+    kabupaten: "Bandar Lampung",
+    lokasi: "Kota Bandar Lampung, Lampung",
+    gambar: "https://img.cnt.traveloka.com/tvlk/blog/2024/07/Bukit-Sakura-Lampung_-Daya-Tarik-Harga-Tiket-Masuk-dan-Lokasinya.jpeg",
+    galeri: ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy8u8WsQb-AKTKd0PVjr-tgAyqdhT35aqrfVyMJSUF-YlvqSquxZePfS8&s=10"],
+    deskripsi: "taman wisata perbukitan bertema Jepang di Bandar Lampung yang terkenal dengan replika pohon sakura, spot foto bertema budaya, serta panorama kota dari ketinggian.",
+    dayaTarik: ["Spot foto", "Pemandangan perbukitan"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: false,
+    maps: "https://www.google.com/maps/search/?api=1&query=Bukit+Sakura+Bandar+Lampung"
+  },
+  {
+    id: "7-BL",
+    nama: "Museum Lampung",
+    kategori: "Budaya",
+    kabupaten: "Bandar Lampung",
+    lokasi: "Kota Bandar Lampung, Lampung",
+    gambar: "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7iZbWWBsaX-1cKxhJLp7fbPBrJMV_V-VToBm29haVSvWdx4ltepUmZPUCpsY4PxsdejzWkFTvsUW7H3lfZTsKmnM4SnjsiDqNn_IfH_dy5b1JIKLGp5Mk-NR3A4rys3Mbwy79T6Q=s680-w680-h510-rw",
+    galeri: ["https://travelspromo.com/wp-content/uploads/2022/01/Koleksi-Benda-di-Museum-Lampung.-Foto-Gmap-Dara-Helmasena.jpg"],
+    deskripsi: "Museum yang menyimpan koleksi sejarah dan budaya Lampung.",
+    dayaTarik: ["Koleksi sejarah", "Wisata edukasi budaya"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: false,
+    maps: "https://www.google.com/maps/search/?api=1&query=Museum+Lampung"
+  },
+  {
+    id: "8-BL",
+    nama: "Pantai Puri Gading",
+    kategori: "Pantai",
+    kabupaten: "Bandar Lampung",
+    lokasi: "Kota Bandar Lampung, Lampung",
+    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSt3Zz36Zlxe7im_f9dzbnWXG8qLT1KLiotj5JZerlYcg&s=10",
+    galeri: ["https://www.indonesia.travel/contentassets/1985e7edea9948fe97344c2d5b1c0b46/teluk.jpg"],
+    deskripsi: "Pantai di kawasan Teluk Betung dengan pemandangan Teluk Lampung.",
+    dayaTarik: ["Pemandangan laut", "Matahari terbenam"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: false,
+    maps: "https://www.google.com/maps/search/?api=1&query=Pantai+Puri+Gading+Bandar+Lampung"
+  },
+
+
+
+
+  }
+
+
+
+
 
 
   // ==================== 2. LAMPUNG SELATAN (kode: LS) ====================
@@ -156,6 +237,7 @@ const wisataData = [
     populer: true,
     maps: "https://www.google.com/maps/search/?api=1&query=Menara+Siger+Lampung+Selatan"
   },
+
 
   // ==================== 3. LAMPUNG TIMUR (kode: LT) ====================
   {
