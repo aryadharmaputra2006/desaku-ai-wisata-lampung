@@ -169,6 +169,22 @@ const wisataData = [
     populer: false,
     maps: "https://www.google.com/maps/search/?api=1&query=Bukit+Sakura+Bandar+Lampung"
   },
+  {
+    id: "7-BL",
+    nama: "Museum Lampung",
+    kategori: "Budaya",
+    kabupaten: "Bandar Lampung",
+    lokasi: "Kota Bandar Lampung, Lampung",
+    gambar: "assets/images/wisata/museum-lampung.jpg",
+    galeri: ["assets/images/wisata/museum-lampung.jpg"],
+    deskripsi: "Museum yang menyimpan koleksi sejarah dan budaya Lampung.",
+    dayaTarik: ["Koleksi sejarah", "Wisata edukasi budaya"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: false,
 
 
 
