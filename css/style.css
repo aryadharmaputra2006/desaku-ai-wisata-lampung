@@ -1183,3 +1183,10 @@ footer .brand img {
 #catalogGrid .heart-btn:hover {
   transform: scale(1.18);
 }
+@media (prefers-reduced-motion: reduce) {
+  #catalogGrid .destination-card,
+  #catalogCount,
+  #catalogGrid .empty-state::before {
+    animation: none;
+  }
+}
