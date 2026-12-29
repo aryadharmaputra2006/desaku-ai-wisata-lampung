@@ -67,7 +67,7 @@ const wisataData = [
     dayaTarik: ["Panorama pulau tropis", "Wisata bahari dan laut", "Pemandangan pesisir"],
     fasilitas: [],
     jamOperasional: null,
-    hargaTiket: null,
+    hargaTiket: 150000,
     informasiTambahan: "Akses penyeberangan umumnya melalui Dermaga Ketapang. Pastikan memeriksa kondisi cuaca sebelum berangkat.",
     rating: null,
     populer: true,
