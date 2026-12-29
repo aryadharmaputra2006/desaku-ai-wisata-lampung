@@ -224,6 +224,22 @@ const wisataData = [
     populer: false,
     maps: "https://www.google.com/maps/search/?api=1&query=Taman+Wisata+Bumi+Kedaton"
   },
+  {
+    id: "10-BL",
+    nama: "Novotel Lampung",
+    kategori: "Penginapan",
+    kabupaten: "Bandar Lampung",
+    lokasi: "Kota Bandar Lampung, Lampung",
+    gambar: "assets/images/wisata/novotel-lampung.jpg",
+    galeri: ["assets/images/wisata/novotel-lampung.jpg"],
+    deskripsi: "Hotel di Bandar Lampung dengan pemandangan ke arah Teluk Lampung.",
+    dayaTarik: ["Pemandangan teluk", "Tempat menginap keluarga"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: false,
 
 
 
