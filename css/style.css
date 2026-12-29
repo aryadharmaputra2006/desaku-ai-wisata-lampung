@@ -1134,3 +1134,8 @@ footer .brand img {
   font-size: 16px;
   transition: transform 0.25s ease;
 }
+#loadMoreBtn:hover {
+  background: linear-gradient(135deg, var(--green-dark), var(--green));
+  transform: translateY(-4px);
+  box-shadow: 0 16px 32px rgba(23, 76, 54, 0.32);
+}
