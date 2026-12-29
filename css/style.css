@@ -1217,3 +1217,8 @@ footer .brand img {
   font-weight: 600;
   transition: background 0.25s ease, color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
 }
+.desktop-nav a:hover {
+  background: var(--mint);
+  color: var(--green-dark);
+  transform: translateY(-1px);
+}
