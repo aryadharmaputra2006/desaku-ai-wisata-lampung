@@ -320,7 +320,19 @@ const wisataData = [
     kategori: "Budaya",
     kabupaten: "Lampung Tengah",
     lokasi: "Kabupaten Lampung Tengah, Lampung",
-    
+    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJiSKXPCzH94tmlawspVudWx9AHIbvRL_luyIEEbRypQ&s=10",
+    galeri: ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGhPwFlRPxrg0hcJHXTTGjFGXMqqy429bdJtMzjgu82Q&s=10"],
+    deskripsi: "Rumah adat Lampung di kawasan Gunung Sugih.",
+    dayaTarik: ["Arsitektur tradisional", "Wisata budaya"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: false,
+    maps: "https://www.google.com/maps/search/?api=1&query=Nuwo+Balak+Lampung+Tengah"
+  
+
 
   }
 ];
