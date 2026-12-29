@@ -1068,3 +1068,18 @@ footer .brand img {
   0%, 100% { transform: rotate(-10deg); }
   50% { transform: rotate(10deg); }
 }
+#catalogCount {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--mint);
+  color: var(--green-dark);
+  font-weight: 700;
+  font-size: 13px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(107, 154, 115, 0.25);
+  box-shadow: var(--shadow-sm);
+  animation: fadeSlideUp 0.35s ease-out both;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
