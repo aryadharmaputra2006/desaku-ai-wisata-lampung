@@ -156,13 +156,13 @@ const wisataData = [
     nama: "Bukit Sakura",
     kategori: "Pegunungan",
     kabupaten: "Bandar Lampung",
-    lokasi: "Kota Bandar Lampung, Lampung",S
+    lokasi: "Kota Bandar Lampung, Lampung",
     gambar: "https://img.cnt.traveloka.com/tvlk/blog/2024/07/Bukit-Sakura-Lampung_-Daya-Tarik-Harga-Tiket-Masuk-dan-Lokasinya.jpeg",
     galeri: ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy8u8WsQb-AKTKd0PVjr-tgAyqdhT35aqrfVyMJSUF-YlvqSquxZePfS8&s=10"],
     deskripsi: "taman wisata perbukitan bertema Jepang di Bandar Lampung yang terkenal dengan replika pohon sakura, spot foto bertema budaya, serta panorama kota dari ketinggian.",
     dayaTarik: ["Spot foto", "Pemandangan perbukitan"],
     fasilitas: [],
-    jamOperasional: 08.00–21.00 WIB,
+    jamOperasional: null,
     hargaTiket: null,
     informasiTambahan: null,
     rating: null,
@@ -187,6 +187,23 @@ const wisataData = [
     populer: false,
     maps: "https://www.google.com/maps/search/?api=1&query=Museum+Lampung"
   },
+  {
+    id: "8-BL",
+    nama: "Pantai Puri Gading",
+    kategori: "Pantai",
+    kabupaten: "Bandar Lampung",
+    lokasi: "Kota Bandar Lampung, Lampung",
+    gambar: "assets/images/wisata/puri-gading.jpg",
+    galeri: ["assets/images/wisata/puri-gading.jpg"],
+    deskripsi: "Pantai di kawasan Teluk Betung dengan pemandangan Teluk Lampung.",
+    dayaTarik: ["Pemandangan laut", "Matahari terbenam"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: false,
+
 
 
 
