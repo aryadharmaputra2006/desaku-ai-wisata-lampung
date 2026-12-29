@@ -312,6 +312,16 @@ const wisataData = [
     rating: null,
     populer: false,
     maps: "https://www.google.com/maps/search/?api=1&query=Saung+Agro+Wisata+Bandar+Lampung"
+
+  },
+  {
+    id: 14,
+    nama: "Nuwo Balak",
+    kategori: "Budaya",
+    kabupaten: "Lampung Tengah",
+    lokasi: "Kabupaten Lampung Tengah, Lampung",
+    
+
   }
 ];
 
