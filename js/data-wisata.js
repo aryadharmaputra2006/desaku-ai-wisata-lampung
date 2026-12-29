@@ -205,13 +205,23 @@ const wisataData = [
     populer: false,
     maps: "https://www.google.com/maps/search/?api=1&query=Pantai+Puri+Gading+Bandar+Lampung"
   },
-
-
-
-
-  }
-
-
+  {
+    id: "9-BL",
+    nama: "Taman Wisata Bumi Kedaton",
+    kategori: "Pegunungan",
+    kabupaten: "Bandar Lampung",
+    lokasi: "Kota Bandar Lampung, Lampung",
+    gambar: "assets/images/wisata/bumi-kedaton.jpg",
+    galeri: ["assets/images/wisata/bumi-kedaton.jpg"],
+    deskripsi: "Wisata alam bernuansa perbukitan di kawasan Batu Putuk.",
+    dayaTarik: ["Udara sejuk", "Rekreasi keluarga"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: false,
+    
 
 
 
