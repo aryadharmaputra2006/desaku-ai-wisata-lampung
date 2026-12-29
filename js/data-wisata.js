@@ -261,6 +261,21 @@ const wisataData = [
     populer: false,
      maps: "https://share.google/3AvIG13HsoSFExfsU"
   },
+  {
+    id: "13-BL",
+    nama: "Vihara Thay Hin Bio",
+    kategori: "Budaya",
+    kabupaten: "Bandar Lampung",
+    lokasi: "Kota Bandar Lampung, Lampung",
+    gambar: "assets/images/wisata/thay-hin-bio.jpg",
+    galeri: ["assets/images/wisata/thay-hin-bio.jpg"],
+    deskripsi: "Vihara bersejarah di kawasan Teluk Betung.",
+    dayaTarik: ["Arsitektur khas", "Sejarah dan budaya"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
 
 
 
