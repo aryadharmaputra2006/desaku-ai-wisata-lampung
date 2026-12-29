@@ -1165,3 +1165,7 @@ footer .brand img {
   animation: muncul 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
   will-change: transform, opacity;
 }
+#catalogGrid .destination-card:nth-child(4n+1) { animation-delay: 0.04s; }
+#catalogGrid .destination-card:nth-child(4n+2) { animation-delay: 0.12s; }
+#catalogGrid .destination-card:nth-child(4n+3) { animation-delay: 0.2s; }
+#catalogGrid .destination-card:nth-child(4n+4) { animation-delay: 0.28s; }
