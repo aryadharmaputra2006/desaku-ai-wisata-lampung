@@ -1009,3 +1009,25 @@ footer .brand img {
   transform: translateY(-2px);
   box-shadow: 0 8px 18px rgba(23, 76, 54, 0.25);
 }
+
+/* jelajahi wisata 3 : Kartu  */
+#catalogGrid .destination-card {
+  border-radius: 22px;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+#catalogGrid .destination-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 22px 44px rgba(23, 76, 54, 0.18);
+}
+#catalogGrid .card-category {
+  background: var(--green);
+  color: var(--white);
+  border-radius: 999px;
+}
+#catalogGrid .detail-btn {
+  background: var(--mint);
+  color: var(--green-dark);
+  padding: 7px 12px;
+  border-radius: 999px;
+}
