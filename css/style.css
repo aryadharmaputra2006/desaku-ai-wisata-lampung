@@ -976,3 +976,14 @@ footer .brand img {
     height: 36px;
   }
 }
+
+/* jelajahi wisata 1 : header */
+.page-header {
+  background: linear-gradient(135deg, var(--green-dark), var(--green) 60%, var(--green-light));
+  text-align: center;
+  padding: 64px 0 72px;
+  border-radius: 0 0 36px 36px;
+}
+.page-header .eyebrow { color: #d8f0dc; }
+.page-header h1 { color: var(--white); margin: 14px 0 10px; }
+.page-header p { color: rgba(255, 255, 255, 0.85); margin: 0 auto; }
