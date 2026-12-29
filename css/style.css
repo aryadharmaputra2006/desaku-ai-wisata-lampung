@@ -1129,3 +1129,8 @@ footer .brand img {
   transform: skewX(-20deg);
   transition: left 0.5s ease;
 }
+#loadMoreBtn::after {
+  content: "↓";
+  font-size: 16px;
+  transition: transform 0.25s ease;
+}
