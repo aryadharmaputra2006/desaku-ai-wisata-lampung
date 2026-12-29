@@ -1345,3 +1345,11 @@ footer .brand img {
 .fav-item:hover img {
   transform: scale(1.06);
 }
+footer {
+  background: linear-gradient(135deg, var(--green-dark), var(--green));
+  color: rgba(255, 255, 255, 0.82);
+  border-top: none;
+  border-radius: 32px 32px 0 0;
+  padding: 36px 5%;
+  box-shadow: 0 -10px 30px rgba(16, 53, 37, 0.12);
+}
