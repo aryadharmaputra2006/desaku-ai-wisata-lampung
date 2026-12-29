@@ -151,6 +151,22 @@ const wisataData = [
     populer: false,
     maps: "https://www.google.com/maps/search/?api=1&query=Puncak+Mas+Bandar+Lampung"
   },
+  {
+    id: "6-BL",
+    nama: "Bukit Sakura",
+    kategori: "Pegunungan",
+    kabupaten: "Bandar Lampung",
+    lokasi: "Kota Bandar Lampung, Lampung",S
+    gambar: "assets/images/wisata/bukit-sakura.jpg",
+    galeri: ["assets/images/wisata/bukit-sakura.jpg"],
+    deskripsi: "Destinasi perbukitan bernuansa taman sakura di Bandar Lampung.",
+    dayaTarik: ["Spot foto", "Pemandangan perbukitan"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: false,
 
 
 
