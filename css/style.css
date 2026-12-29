@@ -1031,3 +1031,26 @@ footer .brand img {
   padding: 7px 12px;
   border-radius: 999px;
 }
+
+/* JELAJAHI WISATA 4 : INFO HASIL */
+#catalogCount {
+  display: inline-block;
+  background: var(--mint);
+  color: var(--green-dark);
+  font-weight: 700;
+  padding: 8px 16px;
+  border-radius: 999px;
+}
+#catalogGrid .empty-state {
+  grid-column: 1 / -1;
+  border: 2px dashed var(--green-light);
+  border-radius: 24px;
+  padding: 48px 24px;
+  background: var(--cream);
+}
+#catalogGrid .empty-state::before {
+  content: "🧭";
+  display: block;
+  font-size: 44px;
+  margin-bottom: 10px;
+}
