@@ -115,6 +115,25 @@ const wisataData = [
     maps: "https://www.google.com/maps/search/?api=1&query=Saung+Agro+Wisata+Bandar+Lampung"
 
   },
+   {
+    id: "4-BL",
+    nama: "Taman Kupu-Kupu Gita Persada",
+    kategori: "Edukasi",
+    kabupaten: "Bandar Lampung",
+    lokasi: "Kota Bandar Lampung, Lampung",
+    gambar: "assets/images/wisata/gita-persada.jpg",
+    galeri: ["assets/images/wisata/gita-persada.jpg"],
+    deskripsi: "Taman konservasi kupu-kupu di kawasan Kemiling.",
+    dayaTarik: ["Konservasi kupu-kupu", "Wisata edukasi"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: false,
+     maps: "https://www.google.com/maps/search/?api=1&query=Taman+Kupu-Kupu+Gita+Persada"
+  },
+
 
   // ==================== 2. LAMPUNG SELATAN (kode: LS) ====================
   {
@@ -350,8 +369,96 @@ const wisataData = [
     populer: false,
     maps: "https://www.google.com/maps/search/?api=1&query=Pantai+Tanjung+Setia+Pesisir+Barat+Lampung"
   },
+  {
+    id: 10,
+    nama: "Menara Siger",
+    kategori: "Budaya",
+    kabupaten: "Lampung Selatan",
+    lokasi: "Kabupaten Lampung Selatan, Lampung",
+    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvBlgCQn6zbnN_J4E8h0v37Kq5Uj7nr1sCE0CYru6TQA&s=10",
+    galeri: [
+      "https://pariwisatalamsel.com/wisata/menara-siger"
+    ],
+    deskripsi: "Landmark ikonik Provinsi Lampung di kawasan Bakauheni yang merepresentasikan identitas budaya daerah.",
+    dayaTarik: ["Ikon budaya Provinsi Lampung", "Pemandangan kawasan pelabuhan dan selat"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: true,
+    maps: "https://www.google.com/maps/search/?api=1&query=Menara+Siger+Lampung+Selatan"
+  },
+  {
+    id: 11,
+    nama: "Lembah Hijau",
+    kategori: "Edukasi",
+    kabupaten: "Bandar Lampung",
+    lokasi: "Kota Bandar Lampung, Lampung",
+    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0iSH2bnVVOjYLrawMdhsHB3hfucC5RL4gtJnWs_0iYQ&s",
+    galeri: [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRLl_7IlDHrOy1MfLzo41GDDRX27uArF97LKxgpJj5PRj1mzHQdEThLm1z&s=10"
+    ],
+    deskripsi: "Taman wisata dan rekreasi keluarga bernuansa alam di Kota Bandar Lampung.",
+    dayaTarik: ["Wisata keluarga", "Ruang terbuka hijau"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: false,
+    maps: "https://www.google.com/maps/search/?api=1&query=Lembah+Hijau+Bandar+Lampung"
+  },
+  {
+    id: 12,
+    nama: "Rainbow Slide Kemiling",
+    kategori: "Edukasi",
+    kabupaten: "Bandar Lampung",
+    lokasi: "Kecamatan Kemiling, Bandar Lampung",
+    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcwfLKakrRiEnnDmXeNGK_kWuKpwCmMHEgObtZa1-ChX9TohfXX8skBrio&s=10",
+    galeri: [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbxHJFhIMwa3f9g1R5M4O3KBX8y-yp25Tz_U9UxbH1dys9PTv3dTHkMCKK&s=10"
+    ],
+    deskripsi: "Wahana rekreasi keluarga di kawasan Kemiling, Bandar Lampung dengan seluncuran warna-warni yang populer.",
+    dayaTarik: ["Wahana rekreasi seru", "Cocok untuk liburan keluarga"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: false,
+    maps: "https://www.google.com/maps/search/?api=1&query=Rainbow+Slide+Kemiling+Bandar+Lampung"
+  },
+  {
+    id: 13,
+    nama: "Saung Agro Wisata",
+    kategori: "Pegunungan",
+    kabupaten: "Bandar Lampung",
+    lokasi: "Kota Bandar Lampung, Lampung",
+    gambar: "https://blue.kumparan.com/image/upload/fl_progressive,fl_lossy,c_fill,f_auto,q_auto:best,w_640/v1644813433/cnkpvop1md3olr4ftumc.jpg",
+    galeri: [
+      "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/c8749121-5a10-40de-813c-c0076846bd57_66a17b1b-fb7f-420a-89a3-ad860ab465d4_Go-Biz_20191126_075551.jpeg"
+    ],
+    deskripsi: "Destinasi wisata bernuansa agro dan perbukitan yang menawarkan suasana santai di Bandar Lampung.",
+    dayaTarik: ["Nuansa perbukitan dan alam", "Area bersantai keluarga"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: false,
+    maps: "https://www.google.com/maps/search/?api=1&query=Saung+Agro+Wisata+Bandar+Lampung"
 
-  // ==================== 15. METRO (kode: MT) ====================
+  },
+  {
+    id: 14,
+    nama: "Nuwo Balak",
+    kategori: "Budaya",
+    kabupaten: "Lampung Tengah",
+    lokasi: "Kabupaten Lampung Tengah, Lampung",
+    
+
+  }
 ];
 
 const artikelData = [
