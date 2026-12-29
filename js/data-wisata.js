@@ -243,6 +243,24 @@ const wisataData = [
     populer: false,
     maps: "https://www.google.com/maps/search/?api=1&query=Novotel+Lampung"
   },
+  {
+    id: "11-BL",
+    nama: "Keripik Nadia",
+    kategori: "Kuliner",
+    kabupaten: "Bandar Lampung",
+    lokasi: "Kota Bandar Lampung, Lampung",
+    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRl-DupkDnOzs3Deb7lmN4IswXqOcngijN9UsPqMDYxEA&s",
+    galeri: ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkawRhvZXKlIIAne8DnFUM9UHBDQYnuchGeCCPTcqJEzS64wGqsKC9-Wg&s=10"],
+    deskripsi: "Kawasan oleh-oleh yang dikenal dengan aneka keripik pisang.",
+    dayaTarik: ["Keripik pisang aneka rasa", "Oleh-oleh khas Lampung"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: false,
+     maps: "https://share.google/3AvIG13HsoSFExfsU"
+  },
 
 
 
