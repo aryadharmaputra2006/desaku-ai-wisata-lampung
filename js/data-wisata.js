@@ -67,7 +67,7 @@ const wisataData = [
     dayaTarik: ["Panorama pulau tropis", "Wisata bahari dan laut", "Pemandangan pesisir"],
     fasilitas: [],
     jamOperasional: null,
-    hargaTiket: null,
+    hargaTiket: 150000,
     informasiTambahan: "Akses penyeberangan umumnya melalui Dermaga Ketapang. Pastikan memeriksa kondisi cuaca sebelum berangkat.",
     rating: null,
     populer: true,
@@ -331,10 +331,24 @@ const wisataData = [
     rating: null,
     populer: false,
     maps: "https://www.google.com/maps/search/?api=1&query=Nuwo+Balak+Lampung+Tengah"
+  },
+  {
+    id: 15, nama: "Taman Kupu-Kupu Gita Persada", kategori: "Edukasi",
+    kabupaten: "Bandar Lampung", lokasi: "Kota Bandar Lampung, Lampung",
+    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlIXl3j57Wkfe8S2_Daccr5NQ8yjOZJuCKbLvSZ29D7Q&s=10",
+    galeri: ["https://dynamic-media-cdn.tripadvisor.com/media/photo-o/08/cf/a2/1f/butterfly-02.jpg?w=900&h=500&s=1"],
+    deskripsi: "Taman konservasi kupu-kupu di kawasan Kemiling, Bandar Lampung yang menawarkan pengalaman edukasi dan interaksi dengan berbagai spesies kupu-kupu.",
+    dayaTarik: ["Konservasi kupu-kupu", "Wisata edukasi"],
+    fasilitas: [], jamOperasional: null, hargaTiket: null,
+    informasiTambahan: null, rating: null, populer: false,
+    maps: "https://www.google.com/maps/search/?api=1&query=Taman+Kupu-Kupu+Gita+Persada"
+  },
+
+
+
   
 
-
-  }
+  
 ];
 
 const artikelData = [
