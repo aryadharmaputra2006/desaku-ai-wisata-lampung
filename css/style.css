@@ -1,9 +1,3 @@
-/* =========================================================
-   DESAKU AI — style.css (Final, clean single-file build)
-   Tema: Forest Green + Glassmorphism + Natural Lampung
-   ========================================================= */
-
-/* ---------- 1. DESIGN TOKENS ---------- */
 :root {
   --green: #174c36;
   --green-dark: #103525;
@@ -45,15 +39,18 @@
   --glass-shadow: 0 20px 50px -24px rgba(0,0,0,0.65);
 }
 
-/* ---------- 2. RESET ---------- */
+/* ---------- RESET ---------- */
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-height) + 16px); }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--nav-height) + 16px);
+}
 body {
   margin: 0;
   background: var(--bg-page);
   color: var(--ink);
   font-family: var(--font-body);
-  line-height: 1.5;
+  line-height: 1.55;
   overflow-x: hidden;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -64,10 +61,14 @@ a { color: inherit; text-decoration: none; }
 button, input, select, textarea { font: inherit; }
 button { -webkit-tap-highlight-color: transparent; }
 ::selection { background: var(--green); color: #fff; }
-:focus-visible { outline: 2px solid var(--green-light); outline-offset: 3px; border-radius: 6px; }
+:focus-visible {
+  outline: 2px solid var(--green-light);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
 :focus:not(:focus-visible) { outline: none; }
 
-/* ---------- 3. MOTION ---------- */
+/* ---------- KEYFRAMES ---------- */
 @keyframes fadeUp { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
 @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
 @keyframes scaleIn { from { opacity: 0; transform: scale(0.94); } to { opacity: 1; transform: scale(1); } }
@@ -91,37 +92,7 @@ button { -webkit-tap-highlight-color: transparent; }
 @keyframes modalPop { from { opacity: 0; transform: translateY(16px) scale(0.96); } to { opacity: 1; transform: translateY(0) scale(1); } }
 @keyframes muncul { from { opacity: 0; transform: translateY(24px) scale(0.96); } to { opacity: 1; transform: translateY(0) scale(1); } }
 
-.animate-fadeup { animation: fadeUp var(--dur) var(--ease) both; }
-.animate-fadein { animation: fadeIn 0.8s ease both; }
-.animate-scalein { animation: scaleIn 0.6s var(--ease-bounce) both; }
-.animate-float { animation: floatY 6s ease-in-out infinite; }
-
-.destination-grid > *, .horizontal-scroll > *, .info-grid > *, .promo-grid > *, .category-list > * {
-  animation: fadeUp 0.65s var(--ease) both;
-}
-.destination-grid > *:nth-child(1), .horizontal-scroll > *:nth-child(1), .info-grid > *:nth-child(1), .category-list > *:nth-child(1) { animation-delay: 0.05s; }
-.destination-grid > *:nth-child(2), .horizontal-scroll > *:nth-child(2), .info-grid > *:nth-child(2), .category-list > *:nth-child(2) { animation-delay: 0.12s; }
-.destination-grid > *:nth-child(3), .horizontal-scroll > *:nth-child(3), .info-grid > *:nth-child(3), .category-list > *:nth-child(3) { animation-delay: 0.19s; }
-.destination-grid > *:nth-child(4), .horizontal-scroll > *:nth-child(4), .category-list > *:nth-child(4) { animation-delay: 0.26s; }
-.destination-grid > *:nth-child(n+5), .horizontal-scroll > *:nth-child(n+5), .category-list > *:nth-child(n+5) { animation-delay: 0.32s; }
-
-@supports (animation-timeline: view()) {
-  .section-top, .banner-frame, .region-banner, .contact-box, .detail-section-box {
-    animation: fadeUp 0.8s var(--ease) both;
-    animation-timeline: view();
-    animation-range: entry 5% cover 26%;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-duration: 0.001ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.001ms !important;
-    scroll-behavior: auto !important;
-  }
-}
-
-/* ---------- 4. HEADER & NAV (putih kaca) ---------- */
+/* ---------- HEADER & NAVIGATION ---------- */
 .topbar {
   height: var(--nav-height);
   padding: 0 6%;
@@ -277,7 +248,7 @@ footer .brand img { height: 38px; }
 .mobile-nav a:hover { color: var(--green); background: var(--mint); padding-left: 12px; }
 .mobile-nav a:last-child { border-bottom: 0; }
 
-/* ---------- 5. BUTTONS & COMMON ---------- */
+/* ---------- BUTTONS & COMMON ---------- */
 .container { width: 100%; max-width: var(--container); margin: 0 auto; padding: 0 5%; }
 .section { padding: 80px 0; }
 .section-cream { background: var(--cream); }
@@ -407,6 +378,7 @@ footer .brand img { height: 38px; }
 }
 .btn-outline:hover::before { transform: scaleY(1); }
 .btn-outline:active { transform: translateY(0); }
+.btn-outline:disabled::before, .btn-outline[disabled]::before { display: none; }
 
 .btn-light {
   position: relative;
@@ -467,8 +439,7 @@ footer .brand img { height: 38px; }
   content: '';
   position: absolute;
   left: 0; bottom: -1px;
-  height: 1.5px;
-  width: 100%;
+  height: 1.5px; width: 100%;
   background: currentColor;
   border-radius: 2px;
   transform: scaleX(0);
@@ -499,9 +470,8 @@ footer .brand img { height: 38px; }
   transform: none;
   box-shadow: none;
 }
-.btn-outline:disabled::before, .btn-outline[disabled]::before { display: none; }
 
-/* ---------- 6. HERO ---------- */
+/* ---------- HERO SECTION ---------- */
 .hero {
   position: relative;
   min-height: 680px;
@@ -628,7 +598,7 @@ footer .brand img { height: 38px; }
 .hero-actions .btn-light:hover { background: var(--glass-bg-strong); transform: translateY(-1px); }
 .hero-actions .btn-light::before { display: none; }
 
-/* ---------- 7. BANNER CAROUSEL ---------- */
+/* ---------- BANNER CAROUSEL ---------- */
 .slider-controls { display: flex; gap: 8px; align-items: center; }
 .slider-controls button {
   width: 42px; height: 42px;
@@ -736,7 +706,7 @@ footer .brand img { height: 38px; }
   background: linear-gradient(90deg, var(--green2), var(--green));
 }
 
-/* ---------- 8. CATEGORIES ---------- */
+/* ---------- CATEGORIES ---------- */
 .category-list { display: grid; grid-template-columns: repeat(9, 1fr); gap: 14px; }
 .category-item {
   position: relative;
@@ -808,7 +778,7 @@ footer .brand img { height: 38px; }
   background: var(--green);
 }
 
-/* ---------- 9. DESTINATION CARDS ---------- */
+/* ---------- DESTINATION CARDS ---------- */
 .destination-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
 .destination-card {
   position: relative;
@@ -946,7 +916,7 @@ footer .brand img { height: 38px; }
   box-shadow: 0 10px 20px -12px rgba(23,76,54,0.8);
 }
 
-/* ---------- 10. HORIZONTAL SCROLL ---------- */
+/* ---------- HORIZONTAL SCROLL ---------- */
 .horizontal-scroll {
   position: relative;
   display: grid;
@@ -984,7 +954,7 @@ footer .brand img { height: 38px; }
   box-shadow: 0 30px 60px -28px rgba(23,76,54,0.6);
 }
 
-/* ---------- 11. INFO / PROMO / REGION ---------- */
+/* ---------- INFO / PROMO / REGION ---------- */
 .info-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
 .info-card {
   position: relative;
@@ -1166,7 +1136,7 @@ footer .brand img { height: 38px; }
   line-height: 1.3;
 }
 
-/* ---------- 12. ABOUT & CONTACT ---------- */
+/* ---------- ABOUT & CONTACT ---------- */
 .two-col {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -1230,7 +1200,7 @@ footer .brand img { height: 38px; }
   margin-right: 4px;
 }
 
-/* ---------- 13. KATALOG (wisata.html) ---------- */
+/* ---------- CATALOG PAGE (wisata.html) ---------- */
 .page-header {
   background: linear-gradient(135deg, var(--green-dark), var(--green) 60%, var(--green-light));
   text-align: center;
@@ -1487,13 +1457,7 @@ footer .brand img { height: 38px; }
 }
 .load-more-wrap { text-align: center; margin-top: 36px; }
 
-@media (prefers-reduced-motion: reduce) {
-  #catalogGrid .destination-card,
-  #catalogCount,
-  #catalogGrid .empty-state::before { animation: none; }
-}
-
-/* ---------- 14. DETAIL PAGE (detail.html) ---------- */
+/* ---------- DETAIL PAGE (detail.html) ---------- */
 main > .section:first-child {
   background:
     linear-gradient(180deg, rgba(10,33,23,0.92) 0%, rgba(23,76,54,0.75) 100%),
@@ -1686,7 +1650,7 @@ main > .section:first-child .breadcrumb span { color: rgba(255,255,255,0.5); }
   transform: translateY(-2px);
 }
 
-/* ---------- 15. MODAL FAVORIT ---------- */
+/* ---------- MODAL FAVORIT ---------- */
 .modal-backdrop {
   position: fixed;
   inset: 0;
@@ -1777,7 +1741,7 @@ main > .section:first-child .breadcrumb span { color: rgba(255,255,255,0.5); }
   background: #fff;
 }
 
-/* ---------- 16. FOOTER & TOAST ---------- */
+/* ---------- FOOTER & TOAST ---------- */
 footer {
   background: linear-gradient(135deg, var(--green-dark), var(--green));
   color: rgba(255,255,255,0.82);
@@ -1835,7 +1799,7 @@ footer .brand img { height: 38px; }
   animation: toastIn 0.35s var(--ease-bounce);
 }
 
-/* ---------- 17. RESPONSIVE ---------- */
+/* ---------- RESPONSIVE ---------- */
 @media (max-width: 1100px) {
   .category-list { grid-template-columns: repeat(5, 1fr); }
   .destination-grid { grid-template-columns: repeat(3, 1fr); }
@@ -1941,5 +1905,11 @@ footer .brand img { height: 38px; }
   .region-orbit small { font-size: 10px; }
 }
 @media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
   .hero::before, .region-orbit, .banner-frame img { animation: none !important; }
 }
