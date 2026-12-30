@@ -977,6 +977,8 @@ footer .brand img {
   }
 }
 
+/* JELAJAHI WISATA */
+
 /* jelajahi wisata 1 : header */
 .page-header {
   background: linear-gradient(135deg, var(--green-dark), var(--green) 60%, var(--green-light));
@@ -1189,4 +1191,177 @@ footer .brand img {
   #catalogGrid .empty-state::before {
     animation: none;
   }
+}
+
+/* TASKBAR MENU ATAS */
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(23, 76, 54, 0.08);
+  box-shadow: 0 8px 28px rgba(23, 76, 54, 0.07);
+}
+.desktop-nav {
+  gap: 6px;
+  align-items: center;
+  padding: 4px;
+}
+
+.desktop-nav a {
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-weight: 600;
+  transition: background 0.25s ease, color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
+}
+.desktop-nav a:hover {
+  background: var(--mint);
+  color: var(--green-dark);
+  transform: translateY(-1px);
+}
+.desktop-nav a.active {
+  background: linear-gradient(135deg, var(--green), var(--green2));
+  color: var(--white);
+  box-shadow: 0 6px 16px rgba(23, 76, 54, 0.22);
+}
+
+.desktop-nav a.active:hover {
+  background: linear-gradient(135deg, var(--green-dark), var(--green));
+  color: var(--white);
+}
+
+.desktop-nav a.active::after {
+  display: none;
+}
+.desktop-nav a:active {
+  transform: scale(0.96);
+}
+.desktop-nav a:focus-visible {
+  outline: 2px solid var(--green-light);
+  outline-offset: 2px;
+}
+
+/* UI : DETAIL WISATA */
+
+.detail-hero-img {
+  border-radius: 28px;
+  box-shadow: var(--shadow);
+  animation: fadeSlideUp 0.5s ease-out both;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+}
+
+.detail-hero-img:hover {
+  transform: scale(1.015);
+  box-shadow: 0 24px 54px rgba(23, 76, 54, 0.14);
+}
+.gallery-thumb {
+  opacity: 0.72;
+  transition: transform 0.25s ease, opacity 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.gallery-thumb:hover {
+  opacity: 1;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(23, 76, 54, 0.16);
+}
+.gallery-thumb.active {
+  opacity: 1;
+  border-color: var(--green);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(23, 76, 54, 0.2);
+}
+.detail-panel {
+  border-radius: 24px;
+  box-shadow: var(--shadow);
+  border-top: 6px solid var(--green);
+  animation: fadeSlideUp 0.55s ease-out 0.08s both;
+  transition: box-shadow 0.3s ease;
+}
+
+.detail-panel:hover {
+  box-shadow: 0 22px 52px rgba(23, 76, 54, 0.13);
+}
+.detail-section-box {
+  border-radius: 22px;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.detail-section-box:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+  border-color: rgba(107, 154, 115, 0.35);
+}
+.tag-pill {
+  border-radius: 999px;
+  border: 1px solid rgba(107, 154, 115, 0.22);
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.tag-pill:hover {
+  background: var(--green);
+  color: var(--white);
+  transform: translateY(-2px);
+}
+
+/* UI : DISUKAI DAN FOOTER */
+
+@keyframes modalPop {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.modal-box {
+  border-radius: 28px;
+  box-shadow: 0 30px 70px rgba(16, 53, 37, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  animation: modalPop 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.fav-item {
+  border-radius: 14px;
+  padding: 10px 12px;
+  border-bottom-color: rgba(23, 76, 54, 0.08);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.fav-item:hover {
+  background: var(--mint);
+  transform: translateX(4px);
+}
+.fav-item img {
+  border-radius: 10px;
+  transition: transform 0.25s ease;
+}
+
+.fav-item:hover img {
+  transform: scale(1.06);
+}
+footer {
+  background: linear-gradient(135deg, var(--green-dark), var(--green));
+  color: rgba(255, 255, 255, 0.82);
+  border-top: none;
+  border-radius: 32px 32px 0 0;
+  padding: 36px 5%;
+  box-shadow: 0 -10px 30px rgba(16, 53, 37, 0.12);
+}
+footer .brand {
+  background: var(--white);
+  padding: 8px 14px;
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+footer .brand:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.18);
 }

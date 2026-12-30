@@ -175,7 +175,7 @@ const wisataData = [
     kategori: "Budaya",
     kabupaten: "Bandar Lampung",
     lokasi: "Kota Bandar Lampung, Lampung",
-    gambar: "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7iZbWWBsaX-1cKxhJLp7fbPBrJMV_V-VToBm29haVSvWdx4ltepUmZPUCpsY4PxsdejzWkFTvsUW7H3lfZTsKmnM4SnjsiDqNn_IfH_dy5b1JIKLGp5Mk-NR3A4rys3Mbwy79T6Q=s680-w680-h510-rw",
+    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKrmajS-hIU9aLk2XYVrT4YA5X1LP5C6ZOdwQYwxBYoQ&s",
     galeri: ["https://travelspromo.com/wp-content/uploads/2022/01/Koleksi-Benda-di-Museum-Lampung.-Foto-Gmap-Dara-Helmasena.jpg"],
     deskripsi: "Museum yang menyimpan koleksi sejarah dan budaya Lampung.",
     dayaTarik: ["Koleksi sejarah", "Wisata edukasi budaya"],
@@ -205,6 +205,7 @@ const wisataData = [
     populer: false,
     maps: "https://www.google.com/maps/search/?api=1&query=Pantai+Puri+Gading+Bandar+Lampung"
   },
+
   {
     id: "9-BL",
     nama: "Taman Wisata Bumi Kedaton",
@@ -306,6 +307,44 @@ const wisataData = [
     populer: true,
     maps: "https://www.google.com/maps/search/?api=1&query=Menara+Siger+Lampung+Selatan"
   },
+  {
+  id: "2-LS",
+    nama: "Air Terjun Way Kalam",
+    kategori: "Air Terjun",
+    kabupaten: "Lampung Selatan",
+    lokasi: "Kabupaten Lampung Selatan, Lampung",
+    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDVEqA1bJrWh04JCSy44tBUtKEcxGdLSIf1v4lgIgnXQ&s=10",
+    galeri: ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5Y0O4bu7Kr1zyfU4yPpd6Zr_3TvFx01NicZ0sVCnGXQ&s=10"],
+    deskripsi: "Air terjun alami di lereng Gunung Rajabasa, Kecamatan Penengahan.",
+    dayaTarik: ["Air terjun alami", "Suasana hutan yang sejuk"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: true,
+    maps: "https://www.google.com/maps/search/?api=1&query=Air+Terjun+Way+Kalam+Lampung+Selatan"
+  },
+    {
+    id: "3-LS",
+    nama: "Pantai Kedu Warna",
+    kategori: "Pantai",
+    kabupaten: "Lampung Selatan",
+    lokasi: "Kabupaten Lampung Selatan, Lampung",
+    gambar: "assets/images/wisata/kedu-warna.jpg",
+    galeri: ["assets/images/wisata/kedu-warna.jpg"],
+    deskripsi: "Pantai di Kalianda yang cocok untuk bersantai bersama keluarga.",
+    dayaTarik: ["Pantai berpasir", "Rekreasi keluarga"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: false,
+    maps: "https://www.google.com/maps/search/?api=1&query=Pantai+Kedu+Warna+Kalianda"
+  },
+  
+
 
 
   // ==================== 3. LAMPUNG TIMUR (kode: LT) ====================
@@ -337,9 +376,26 @@ const wisataData = [
     kategori: "Budaya",
     kabupaten: "Lampung Tengah",
     lokasi: "Kabupaten Lampung Tengah, Lampung",
-    
+    gambar: "https://image.popbela.com/post/20201026/nuwo-sesat-lampung-64987939b41b4230426dbbefe406b1a8.jpg",
+    galeri: ["https://image.popbela.com/post/20201026/rumah-nuwo-sesat-10ca6412c48ee299e06198a0a6a49a47.png"],
+    deskripsi: "Nuwo Balak merupakan rumah adat tradisional Lampung yang menjadi salah satu simbol kebudayaan dan identitas masyarakat Lampung Tengah.",
+    dayaTarik: [
+      "Arsitektur rumah adat Lampung",
+      "Wisata edukasi budaya",
+      "Pengenalan tradisi masyarakat Lampung",
+      "Nilai sejarah dan budaya lokal"
+    ],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: "Pastikan jadwal kunjungan dan izin masuk terlebih dahulu sebelum berkunjung.",
+    rating: null,
+    populer: true,
+    maps: "https://www.google.com/maps/search/?api=1&query=Nuwo+Balak+Gunung+Sugih+Lampung+Tengah"
+},
 
-  },
+
+    
 
   // ==================== 5. LAMPUNG UTARA (kode: LU) ====================
 
@@ -350,10 +406,8 @@ const wisataData = [
     kategori: "Wisata Alam",
     kabupaten: "Lampung Barat",
     lokasi: "Perbatasan Lampung Barat dan Sumatera Selatan",
-    gambar: "https://disbudpar.okuselatankab.go.id/wp-content/uploads/sites/13/2025/02/ICON-DANAU-RANAU.jpg",
-    galeri: [
-      "https://disbudpar.okuselatankab.go.id/wp-content/uploads/sites/13/2025/02/ICON-DANAU-RANAU.jpg"
-    ],
+    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvv6LhQrRxjy2aJeXm3JdWjCTRYkJHqDK16xJWjgN-POnMOMR8eXqN1TM&s=10",
+    galeri: ["https://img.cnt.traveloka.com/tvlk/blog/2020/09/Danau-Ranau-shutterstock_1192053121.jpeg"],
     deskripsi: "Danau luas dengan latar perbukitan hijau yang menawarkan panorama alam menenangkan di wilayah barat Lampung.",
     dayaTarik: ["Danau luas berlatar perbukitan", "Suasana alam dataran tinggi"],
     fasilitas: [],
