@@ -415,6 +415,24 @@ const wisataData = [
     informasiTambahan: null,
     rating: null,
     populer: false,
+    maps: "https://www.google.com/maps/search/?api=1&query=Pantai+Sebalang+Katibung"
+  },
+  {
+    id: "9-LS",
+    nama: "Pantai Wartawan",
+    kategori: "Pantai",
+    kabupaten: "Lampung Selatan",
+    lokasi: "Way Muli, Kecamatan Rajabasa, Lampung Selatan",
+    gambar: "assets/images/wisata/pantai-wartawan.jpg",
+    galeri: ["assets/images/wisata/pantai-wartawan.jpg"],
+    deskripsi: "Pantai dengan sumber air panas di dekat bibir pantai.",
+    dayaTarik: ["Sumber air panas", "Pemandangan laut"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: "Cek status Gunung Anak Krakatau sebelum berkunjung.",
+    rating: null,
+    populer: false,
 
 
   
