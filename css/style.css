@@ -95,45 +95,105 @@ button { -webkit-tap-highlight-color: transparent; }
 }
 
 /* Animations */
-@keyframes fadeSlideUp {
-  from { opacity: 0; transform: translateY(16px); }
-  to { opacity: 1; transform: translateY(0); }
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: translateY(0); }
 }
-
-@keyframes heroFadeUp {
-  from { opacity: 0; transform: translateY(28px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
-@keyframes compassWobble {
-  0%, 100% { transform: rotate(-10deg); }
-  50% { transform: rotate(10deg); }
-}
-
-@keyframes muncul {
-  from { opacity: 0; transform: translateY(24px) scale(0.96); }
-  to { opacity: 1; transform: translateY(0) scale(1); }
-}
-
-@keyframes modalPop {
-  from { opacity: 0; transform: translateY(20px) scale(0.95); }
-  to { opacity: 1; transform: translateY(0) scale(1); }
-}
-
-@keyframes backdropFade {
+@keyframes fadeIn {
   from { opacity: 0; }
-  to { opacity: 1; }
+  to   { opacity: 1; }
+}
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.94); }
+  to   { opacity: 1; transform: scale(1); }
+}
+@keyframes floatY {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-10px); }
+}
+@keyframes driftSlow {
+  0%   { transform: translate3d(0, 0, 0) scale(1.04); }
+  50%  { transform: translate3d(-1.5%, -1%, 0) scale(1.08); }
+  100% { transform: translate3d(0, 0, 0) scale(1.04); }
+}
+@keyframes shimmer {
+  0%   { background-position: -220% 0; }
+  100% { background-position: 220% 0; }
+}
+@keyframes pulseRing {
+  0%   { box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.45); }
+  70%  { box-shadow: 0 0 0 12px rgba(255, 255, 255, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(255, 255, 255, 0); }
+}
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(24px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes toastIn {
+  from { opacity: 0; transform: translate(-50%, 20px) scale(0.96); }
+  to   { opacity: 1; transform: translate(-50%, 0) scale(1); }
+}
+@keyframes mobileNavIn {
+  from { opacity: 0; transform: translateY(-8px); }
+  to   { opacity: 1; transform: translateY(0); }
 }
 
-@keyframes heartPop {
-  0%   { transform: scale(1); }
-  40%  { transform: scale(1.35); }
-  100% { transform: scale(1); }
+/* Utility animasi */
+.animate-fadeup  { animation: fadeUp var(--dur) var(--ease) both; }
+.animate-fadein  { animation: fadeIn 0.8s ease both; }
+.animate-scalein { animation: scaleIn 0.6s var(--ease-bounce) both; }
+.animate-float   { animation: floatY 6s ease-in-out infinite; }
+
+/* Stagger otomatis untuk grid (murni CSS) */
+.destination-grid > *,
+.horizontal-scroll > *,
+.info-grid > *,
+.promo-grid > *,
+.category-list > * {
+  animation: fadeUp 0.65s var(--ease) both;
+}
+.destination-grid > *:nth-child(1),
+.horizontal-scroll > *:nth-child(1),
+.info-grid > *:nth-child(1),
+.category-list > *:nth-child(1) { animation-delay: 0.05s; }
+.destination-grid > *:nth-child(2),
+.horizontal-scroll > *:nth-child(2),
+.info-grid > *:nth-child(2),
+.category-list > *:nth-child(2) { animation-delay: 0.12s; }
+.destination-grid > *:nth-child(3),
+.horizontal-scroll > *:nth-child(3),
+.info-grid > *:nth-child(3),
+.category-list > *:nth-child(3) { animation-delay: 0.19s; }
+.destination-grid > *:nth-child(4),
+.horizontal-scroll > *:nth-child(4),
+.category-list > *:nth-child(4) { animation-delay: 0.26s; }
+.destination-grid > *:nth-child(n+5),
+.horizontal-scroll > *:nth-child(n+5),
+.category-list > *:nth-child(n+5) { animation-delay: 0.32s; }
+
+/* Scroll-reveal progresif (browser modern) */
+@supports (animation-timeline: view()) {
+  .section-top,
+  .banner-frame,
+  .region-banner,
+  .contact-box,
+  .detail-section-box {
+    animation: fadeUp 0.8s var(--ease) both;
+    animation-timeline: view();
+    animation-range: entry 5% cover 26%;
+  }
 }
 
-@keyframes tapisDrift {
-  0%   { background-position: 0 0; }
-  100% { background-position: 120px 0; }
+/* Hormati preferensi pengguna */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
 }
 
 /* Header & Navigation */
