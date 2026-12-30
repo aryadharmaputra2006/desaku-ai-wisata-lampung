@@ -1573,16 +1573,72 @@ button { -webkit-tap-highlight-color: transparent; }
 .two-col {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 40px;
+  gap: 44px;
   align-items: start;
 }
-.contact-box {
-  background: var(--cream);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: 28px;
+.two-col > div:first-child h2 {
+  position: relative;
+  padding-bottom: 14px;
 }
-.contact-box p { font-size: 14px; color: var(--muted); margin: 0 0 10px; }
+.two-col > div:first-child h2::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 46px;
+  height: 4px;
+  border-radius: 4px;
+  background: linear-gradient(90deg, var(--green2), var(--green-light));
+}
+.contact-box {
+  position: relative;
+  background: #fff;
+  border: 1px solid rgba(23, 76, 54, 0.10);
+  border-radius: var(--radius-lg);
+  padding: 30px 28px;
+  box-shadow: 0 18px 44px -30px rgba(23, 76, 54, 0.5);
+  overflow: hidden;
+  transition: transform var(--dur) var(--ease), box-shadow var(--dur) var(--ease);
+}
+.contact-box::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(120% 90% at 100% 0%, rgba(107, 154, 115, 0.16) 0%, transparent 55%);
+  pointer-events: none;
+}
+.contact-box::after {
+  content: '';
+  position: absolute;
+  left: 28px;
+  right: 28px;
+  top: 0;
+  height: 3px;
+  border-radius: 0 0 4px 4px;
+  background: linear-gradient(90deg, var(--green2), var(--green-light), transparent);
+}
+.contact-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 26px 56px -32px rgba(23, 76, 54, 0.6);
+}
+.contact-box > * { position: relative; z-index: 1; }
+.contact-box .eyebrow { margin-bottom: 12px; }
+.contact-box h3 {
+  color: #163024;
+  letter-spacing: -0.3px;
+}
+.contact-box p {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 0 0 12px;
+  line-height: 1.75;
+}
+.contact-box p:last-child { margin-bottom: 0; }
+.contact-box p b {
+  color: var(--green-dark);
+  font-weight: 800;
+  margin-right: 4px;
+}
 
 /* Catalog Page (wisata.html) */
 .page-header {
