@@ -398,6 +398,23 @@ const wisataData = [
     rating: null,
     populer: false,
     maps: "https://www.google.com/maps/search/?api=1&query=Pantai+Minang+Rua+Lampung+Selatan"
+  },
+  {
+    id: "7-LS",
+    nama: "Pantai Sebalang",
+    kategori: "Pantai",
+    kabupaten: "Lampung Selatan",
+    lokasi: "Desa Tarahan, Kecamatan Katibung, Lampung Selatan",
+    gambar: "assets/images/wisata/sebalang.jpg",
+    galeri: ["assets/images/wisata/sebalang.jpg"],
+    deskripsi: "Pantai di Dusun Sebalang dengan pasir putih dan bebatuan.",
+    dayaTarik: ["Matahari terbenam", "Bebatuan pantai"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: false,
 
 
   
