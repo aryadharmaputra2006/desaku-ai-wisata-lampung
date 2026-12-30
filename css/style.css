@@ -704,20 +704,49 @@ button { -webkit-tap-highlight-color: transparent; }
 
 /* Text Link */
 .text-link {
+  position: relative;
   font-size: 13px;
   font-weight: 700;
+  letter-spacing: 0.1px;
   color: var(--green);
   display: inline-flex;
   align-items: center;
   gap: 6px;
   white-space: nowrap;
-  transition: all 0.2s ease;
+  padding: 2px 0;
+  transition: color var(--dur-fast) var(--ease), gap var(--dur-fast) var(--ease);
 }
-
+/* Garis bawah animasi dari kiri */
+.text-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  height: 1.5px;
+  width: 100%;
+  background: currentColor;
+  border-radius: 2px;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--dur) var(--ease);
+}
 .text-link:hover {
+  text-decoration: none;
   color: var(--green2);
-  gap: 10px;
-  text-decoration: underline;
+  gap: 10px; /* panah/teks bergeser sedikit */
+}
+.text-link:hover::after {
+  transform: scaleX(1);
+}
+.text-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+/* Varian di dalam latar gelap (mis. banner) */
+.section-cream .text-link,
+.section-mint .text-link {
+  color: var(--green);
 }
 
 /* Button Focus */
