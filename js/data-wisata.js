@@ -343,6 +343,22 @@ const wisataData = [
     populer: false,
     maps: "https://www.google.com/maps/search/?api=1&query=Pantai+Kedu+Warna+Kalianda"
   },
+  {
+    id: "4-LS",
+    nama: "Pantai Marina",
+    kategori: "Pantai",
+    kabupaten: "Lampung Selatan",
+    lokasi: "Kabupaten Lampung Selatan, Lampung",
+    gambar: "assets/images/wisata/pantai-marina.jpg",
+    galeri: ["assets/images/wisata/pantai-marina.jpg"],
+    deskripsi: "Pantai berbatu di kawasan Kalianda dengan pemandangan laut.",
+    dayaTarik: ["Batu karang", "Matahari terbenam"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: false,
   
 
 
