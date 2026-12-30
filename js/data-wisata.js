@@ -368,8 +368,8 @@ const wisataData = [
     kategori: "Air Terjun",
     kabupaten: "Lampung Selatan",
     lokasi: "Desa Tanjung Heran, Kecamatan Penengahan, Lampung Selatan",
-    gambar: "assets/images/wisata/curug-layang.jpg",
-    galeri: ["assets/images/wisata/curug-layang.jpg"],
+    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTB6sWGYyW1ZkgpZzePhMbXywBWBf2WXgwOcenM30v0tA&s",
+    galeri: ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHzsKQLq2_y-_HmfdZrijVWRrJDRpzBcOZ96MbV3JRxA&s=10"],
     deskripsi: "Air terjun alami di Dusun Jati, Desa Tanjung Heran.",
     dayaTarik: ["Air terjun alami", "Suasana pedesaan"],
     fasilitas: [],
@@ -378,6 +378,7 @@ const wisataData = [
     informasiTambahan: null,
     rating: null,
     populer: false,
+    
   
 
 
