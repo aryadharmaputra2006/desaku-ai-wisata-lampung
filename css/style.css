@@ -641,24 +641,65 @@ button { -webkit-tap-highlight-color: transparent; }
 
 /* Light Button */
 .btn-light {
+  position: relative;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
-  border: 1px solid rgba(255, 255, 255, 0.5);
-  border-radius: 12px;
-  background: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
   color: var(--green);
-  padding: 12px 20px;
+  padding: 13px 26px;
   font-size: 13px;
   font-weight: 700;
+  letter-spacing: 0.2px;
+  line-height: 1;
   cursor: pointer;
-  transition: all 0.25s ease;
+  overflow: hidden;
+  isolation: isolate;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 10px 24px -14px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  transition: transform var(--dur-fast) var(--ease), background var(--dur-fast) var(--ease), box-shadow var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease);
 }
-
+/* Kilau lembut saat hover */
+.btn-light::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(110deg,
+    transparent 25%,
+    rgba(255, 255, 255, 0.85) 50%,
+    transparent 75%);
+  background-size: 220% 100%;
+  background-position: -220% 0;
+  opacity: 0;
+  transition: opacity var(--dur-fast) var(--ease);
+}
 .btn-light:hover {
-  background: var(--mint);
   transform: translateY(-2px);
+  background: #ffffff;
+  box-shadow: 0 16px 34px -16px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+.btn-light:hover::before {
+  opacity: 0.7;
+  animation: shimmer 1s var(--ease);
+}
+.btn-light:active {
+  transform: translateY(0);
+}
+.btn-light:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.btn-light:disabled,
+.btn-light[disabled] {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
 }
 
 /* Text Link */
