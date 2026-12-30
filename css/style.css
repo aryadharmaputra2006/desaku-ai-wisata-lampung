@@ -2745,3 +2745,23 @@ footer .brand:hover {
   transform: translateY(-2px);
   box-shadow: 0 10px 22px rgba(0, 0, 0, 0.18);
 }
+
+/* Perbaikan kontras header putih kaca */
+.icon-btn,
+.menu-toggle {
+  color: var(--green-dark);
+  background: #fff;
+  border-color: rgba(23, 76, 54, 0.14);
+}
+.icon-btn:hover,
+.menu-toggle:hover {
+  background: var(--mint);
+  border-color: rgba(23, 76, 54, 0.28);
+}
+.desktop-nav {
+  background: var(--mint-soft);
+  border-color: rgba(23, 76, 54, 0.10);
+  box-shadow: var(--shadow-sm);
+}
+.brand small { color: var(--muted); }
+.brand-ai { color: var(--green); }
