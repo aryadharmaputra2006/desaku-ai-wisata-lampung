@@ -379,7 +379,24 @@ const wisataData = [
     rating: null,
     populer: false,
     maps: "https://www.google.com/maps/search/?api=1&query=Air+Terjun+Curug+Layang+Lampung+Selatan"
-    
+  },
+  {
+    id: "6-LS",
+    nama: "Pantai Minang Rua",
+    kategori: "Pantai",
+    kabupaten: "Lampung Selatan",
+    lokasi: "Desa Kelawi, Kecamatan Bakauheni, Lampung Selatan",
+    gambar: "assets/images/wisata/minang-rua.jpg",
+    galeri: ["assets/images/wisata/minang-rua.jpg"],
+    deskripsi: "Pantai berpasir putih yang dikenal dengan penangkaran penyu.",
+    dayaTarik: ["Pasir putih", "Penangkaran penyu"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: false,
+
 
   
 
