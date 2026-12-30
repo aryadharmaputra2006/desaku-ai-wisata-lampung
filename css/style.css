@@ -754,18 +754,31 @@ button { -webkit-tap-highlight-color: transparent; }
 .btn-outline:focus-visible,
 .btn-light:focus-visible,
 .text-link:focus-visible {
-  outline: 2px solid var(--green-light);
+  outline: 2px solid var(--accent);
   outline-offset: 3px;
+  border-radius: 999px;
+}
+
+/* Fokus di atas latar gelap memakai cincin putih agar kontras */
+.hero .btn-light:focus-visible,
+.banner-frame .btn-light:focus-visible,
+.region-banner .btn-light:focus-visible {
+  outline: 2px solid rgba(255, 255, 255, 0.9);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 5px rgba(255, 255, 255, 0.18);
 }
 
 .btn-primary:disabled,
 .btn-outline:disabled,
-.btn-light:disabled {
+.btn-light:disabled,
+.text-link:disabled {
   opacity: 0.55;
   cursor: not-allowed;
   transform: none;
   box-shadow: none;
 }
+
+:focus:not(:focus-visible) { outline: none; }
 
 /* Hero Section */
 
