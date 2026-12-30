@@ -578,26 +578,65 @@ button { -webkit-tap-highlight-color: transparent; }
 
 /* Outline Button */
 .btn-outline {
+  position: relative;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
-  border: 1px solid var(--green);
-  border-radius: 12px;
-  background: transparent;
+  border: 1px solid rgba(23, 76, 54, 0.28);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.7);
   color: var(--green);
-  padding: 11px 20px;
+  padding: 12px 24px;
   font-size: 13px;
   font-weight: 700;
+  letter-spacing: 0.2px;
+  line-height: 1;
   cursor: pointer;
-  transition: all 0.25s ease;
+  overflow: hidden;
+  isolation: isolate;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: background var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease), transform var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease), box-shadow var(--dur-fast) var(--ease);
 }
-
+/* Lapisan isi hijau yang tumbuh dari bawah saat hover */
+.btn-outline::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(140deg, var(--green2) 0%, var(--green) 60%, var(--green-dark) 100%);
+  transform: scaleY(0);
+  transform-origin: bottom;
+  transition: transform var(--dur) var(--ease);
+  border-radius: inherit;
+}
 .btn-outline:hover {
-  background: var(--green);
   color: #fff;
+  border-color: var(--green);
   transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(23, 76, 54, 0.15);
+  box-shadow: 0 14px 30px -16px rgba(23, 76, 54, 0.8);
+}
+.btn-outline:hover::before {
+  transform: scaleY(1);
+}
+.btn-outline:active {
+  transform: translateY(0);
+}
+.btn-outline:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.btn-outline:disabled,
+.btn-outline[disabled] {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+.btn-outline:disabled::before,
+.btn-outline[disabled]::before {
+  display: none;
 }
 
 /* Light Button */
