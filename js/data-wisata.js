@@ -360,6 +360,24 @@ const wisataData = [
     informasiTambahan: null,
     rating: null,
     populer: false,
+    maps: "https://www.google.com/maps/search/?api=1&query=Pantai+Marina+Kalianda"
+  },
+  {
+    id: "5-LS",
+    nama: "Air Terjun Curug Layang",
+    kategori: "Air Terjun",
+    kabupaten: "Lampung Selatan",
+    lokasi: "Desa Tanjung Heran, Kecamatan Penengahan, Lampung Selatan",
+    gambar: "assets/images/wisata/curug-layang.jpg",
+    galeri: ["assets/images/wisata/curug-layang.jpg"],
+    deskripsi: "Air terjun alami di Dusun Jati, Desa Tanjung Heran.",
+    dayaTarik: ["Air terjun alami", "Suasana pedesaan"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: false,
   
 
 
