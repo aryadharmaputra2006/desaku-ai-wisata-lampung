@@ -438,12 +438,12 @@ const wisataData = [
   {
 
     id: "11-LS",
-    nama: "Pantai Pasir Putih",
+    nama: "Pantai Raden Intan",
     kategori: "Pantai",
     kabupaten: "Lampung Selatan",
     lokasi: "Rangai Tri Tunggal, Kecamatan Katibung, Lampung Selatan",
-    gambar: "assets/images/wisata/pasir-putih.jpg",
-    galeri: ["assets/images/wisata/pasir-putih.jpg"],
+    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNatVm4BV0La-rH5NlnEzxM-vImHOrWVBlrWTk6Qll-zW3hjL3dn07gFE&s=10",
+    galeri: ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNatVm4BV0La-rH5NlnEzxM-vImHOrWVBlrWTk6Qll-zW3hjL3dn07gFE&s=10"],
     deskripsi: "Pantai di Katibung yang biasa dikunjungi saat akhir pekan.",
     dayaTarik: ["Pemandangan laut", "Rekreasi keluarga"],
     fasilitas: [],
@@ -454,6 +454,7 @@ const wisataData = [
     populer: false,
      maps: "https://www.google.com/maps/search/?api=1&query=Pantai+Pasir+Putih+Katibung"
   },
+  
 
 
   
