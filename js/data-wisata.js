@@ -434,6 +434,7 @@ const wisataData = [
     rating: null,
     populer: false,
     maps: "https://www.google.com/maps/search/?api=1&query=Pantai+Wartawan+Lampung+Selatan"
+  },
 
 
   
