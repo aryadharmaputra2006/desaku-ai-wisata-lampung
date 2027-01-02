@@ -452,6 +452,8 @@ const wisataData = [
     informasiTambahan: null,
     rating: null,
     populer: false,
+     maps: "https://www.google.com/maps/search/?api=1&query=Pantai+Pasir+Putih+Katibung"
+  },
 
 
   
