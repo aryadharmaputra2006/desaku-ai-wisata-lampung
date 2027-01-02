@@ -454,7 +454,25 @@ const wisataData = [
     populer: false,
      maps: "https://www.google.com/maps/search/?api=1&query=Pantai+Pasir+Putih+Katibung"
   },
-  
+  {
+    id: "12-LS",
+    nama: "Gunung Rajabasa",
+    kategori: "Pegunungan",
+    kabupaten: "Lampung Selatan",
+    lokasi: "Kecamatan Kalianda dan Rajabasa, Lampung Selatan",
+    gambar: "assets/images/wisata/gunung-rajabasa.jpg",
+    galeri: ["assets/images/wisata/gunung-rajabasa.jpg"],
+    deskripsi: "Gunung setinggi 1.281 mdpl dengan jalur pendakian, antara lain lewat Desa Sumur Kumbang.",
+    dayaTarik: ["Pendakian", "Hutan alami"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: "Tanyakan kondisi jalur kepada pengelola sebelum mendaki.",
+    rating: null,
+    populer: false,
+    
+
+
 
 
   
