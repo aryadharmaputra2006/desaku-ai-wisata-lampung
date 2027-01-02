@@ -603,6 +603,8 @@ const wisataData = [
     informasiTambahan: null,
     rating: null,
     populer: true,
+    maps: "https://www.google.com/maps/search/?api=1&query=Danau+Tirta+Gangga+Seputih+Banyak"
+  },
 
 
     
