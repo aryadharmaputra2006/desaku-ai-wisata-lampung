@@ -605,7 +605,8 @@ const wisataData = [
     populer: true,
     maps: "https://www.google.com/maps/search/?api=1&query=Danau+Tirta+Gangga+Seputih+Banyak"
   },
-  
+
+
 
 
     
@@ -614,7 +615,7 @@ const wisataData = [
 
   // ==================== 6. LAMPUNG BARAT (kode: LB) ====================
   {
-    id: "1-LB",
+    id: "2-LB",
     nama: "Danau Ranau",
     kategori: "Wisata Alam",
     kabupaten: "Lampung Barat",
@@ -631,6 +632,23 @@ const wisataData = [
     populer: true,
     maps: "https://www.google.com/maps/search/?api=1&query=Danau+Ranau+Lampung+Barat"
   },
+  {
+    id: "2-LTG",
+    nama: "Air Terjun Curup Tujuh",
+    kategori: "Air Terjun",
+    kabupaten: "Lampung Tengah",
+    lokasi: "Desa Kota Batu, Kecamatan Pubian, Lampung Tengah",
+    gambar: "assets/images/wisata/curup-tujuh.jpg",
+    galeri: ["assets/images/wisata/curup-tujuh.jpg"],
+    deskripsi: "Air terjun di kawasan yang masih asri di Pubian.",
+    dayaTarik: ["Air terjun alami", "Suasana asri"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: false,
+
 
   // ==================== 7. TANGGAMUS (kode: TG) ====================
   {
