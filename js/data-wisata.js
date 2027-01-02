@@ -482,7 +482,7 @@ const wisataData = [
     galeri: ["https://media.suara.com/pictures/970x544/2023/12/26/51582-wisata-gunung-batu-di-lampung-selatan.jpg"],
     deskripsi: "Perbukitan dengan susunan bongkahan batu granit berukuran besar.",
     dayaTarik: ["Formasi batu granit", "Spot foto"],
-    fasilitas: [],m
+    fasilitas: [],
     jamOperasional: null,
     hargaTiket: null,
     informasiTambahan: null,
@@ -490,6 +490,24 @@ const wisataData = [
     populer: false,
     maps: "https://www.google.com/maps/search/?api=1&query=Gunung+Batu+Tanjung+Bintang"
   },
+  {
+    id: "14-LS",
+    nama: "RM Bule Sop Kalianda",
+    kategori: "Kuliner",
+    kabupaten: "Lampung Selatan",
+    lokasi: "Jalan Raden Intan, Kalianda, Lampung Selatan",
+    gambar: "assets/images/wisata/bule-sop.jpg",
+    galeri: ["assets/images/wisata/bule-sop.jpg"],
+    deskripsi: "Rumah makan dengan menu andalan aneka sop.",
+    dayaTarik: ["Sop iga sapi", "Sop tulang kambing"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: false,
+
+
 
 
     
