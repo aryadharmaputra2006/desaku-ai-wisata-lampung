@@ -460,8 +460,8 @@ const wisataData = [
     kategori: "Pegunungan",
     kabupaten: "Lampung Selatan",
     lokasi: "Kecamatan Kalianda dan Rajabasa, Lampung Selatan",
-    gambar: "assets/images/wisata/gunung-rajabasa.jpg",
-    galeri: ["assets/images/wisata/gunung-rajabasa.jpg"],
+    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSk89YhNqL2P6blklKpppp-1jXqHMxmDqJSrmpH67ccw&s=10",
+    galeri: ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSk89YhNqL2P6blklKpppp-1jXqHMxmDqJSrmpH67ccw&s=10"],
     deskripsi: "Gunung setinggi 1.281 mdpl dengan jalur pendakian, antara lain lewat Desa Sumur Kumbang.",
     dayaTarik: ["Pendakian", "Hutan alami"],
     fasilitas: [],
@@ -470,6 +470,8 @@ const wisataData = [
     informasiTambahan: "Tanyakan kondisi jalur kepada pengelola sebelum mendaki.",
     rating: null,
     populer: false,
+    maps: "https://www.google.com/maps/search/?api=1&query=Gunung+Batu+Tanjung+Bintang"
+  },
     
 
 
