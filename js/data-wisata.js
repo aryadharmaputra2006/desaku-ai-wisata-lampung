@@ -648,6 +648,8 @@ const wisataData = [
     informasiTambahan: null,
     rating: null,
     populer: false,
+    maps: "https://www.google.com/maps/search/?api=1&query=Air+Terjun+Curup+Tujuh+Pubian"
+  },
 
 
   // ==================== 7. TANGGAMUS (kode: TG) ====================
