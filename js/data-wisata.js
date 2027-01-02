@@ -585,7 +585,24 @@ const wisataData = [
     rating: null,
     populer: true,
     maps: "https://www.google.com/maps/search/?api=1&query=Nuwo+Balak+Gunung+Sugih+Lampung+Tengah"
+
 },
+{
+    id: "1-LTG",
+    nama: "Danau Tirta Gangga",
+    kategori: "Wisata Alam",
+    kabupaten: "Lampung Tengah",
+    lokasi: "Desa Swastika Buana, Kecamatan Seputih Banyak, Lampung Tengah",
+    gambar: "assets/images/wisata/tirta-gangga.jpg",
+    galeri: ["assets/images/wisata/tirta-gangga.jpg"],
+    deskripsi: "Danau buatan untuk irigasi dengan pura di tengahnya.",
+    dayaTarik: ["Pura di tengah danau", "Matahari terbenam", "Memancing"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: true,
 
 
     
