@@ -593,8 +593,8 @@ const wisataData = [
     kategori: "Wisata Alam",
     kabupaten: "Lampung Tengah",
     lokasi: "Desa Swastika Buana, Kecamatan Seputih Banyak, Lampung Tengah",
-    gambar: "assets/images/wisata/tirta-gangga.jpg",
-    galeri: ["assets/images/wisata/tirta-gangga.jpg"],
+    gambar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSePDFbbQ1BNuHw9R3q-e4b2YZXS_6fyNJGpxYZhg1LAA&s=10",
+    galeri: ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSePDFbbQ1BNuHw9R3q-e4b2YZXS_6fyNJGpxYZhg1LAA&s=10"],
     deskripsi: "Danau buatan untuk irigasi dengan pura di tengahnya.",
     dayaTarik: ["Pura di tengah danau", "Matahari terbenam", "Memancing"],
     fasilitas: [],
@@ -605,6 +605,7 @@ const wisataData = [
     populer: true,
     maps: "https://www.google.com/maps/search/?api=1&query=Danau+Tirta+Gangga+Seputih+Banyak"
   },
+  
 
 
     
