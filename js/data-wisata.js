@@ -508,6 +508,23 @@ const wisataData = [
     populer: false,
      maps: "https://www.google.com/maps/search/?api=1&query=RM+Bule+Sop+Kalianda"
   },
+  {
+    id: "15-LS",
+    nama: "RM Pondok Air Panas Kalianda",
+    kategori: "Kuliner",
+    kabupaten: "Lampung Selatan",
+    lokasi: "Jalan Pesisir, Kalianda, Lampung Selatan",
+    gambar: "assets/images/wisata/pondok-air-panas.jpg",
+    galeri: ["assets/images/wisata/pondok-air-panas.jpg"],
+    deskripsi: "Rumah makan di tepi laut dengan kolam air panas alami.",
+    dayaTarik: ["Makanan laut", "Berendam air panas"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: false,
+
 
 
 
