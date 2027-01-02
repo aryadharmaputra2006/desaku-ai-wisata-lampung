@@ -470,8 +470,26 @@ const wisataData = [
     informasiTambahan: "Tanyakan kondisi jalur kepada pengelola sebelum mendaki.",
     rating: null,
     populer: false,
-    maps: "https://www.google.com/maps/search/?api=1&query=Gunung+Batu+Tanjung+Bintang"
+     maps: "https://www.google.com/maps/search/?api=1&query=Gunung+Rajabasa+Lampung"
   },
+  {
+    id: "13-LS",
+    nama: "Wisata Gunung Batu",
+    kategori: "Pegunungan",
+    kabupaten: "Lampung Selatan",
+    lokasi: "Kecamatan Tanjung Bintang, Lampung Selatan",
+    gambar: "assets/images/wisata/gunung-batu.jpg",
+    galeri: ["assets/images/wisata/gunung-batu.jpg"],
+    deskripsi: "Perbukitan dengan susunan bongkahan batu granit berukuran besar.",
+    dayaTarik: ["Formasi batu granit", "Spot foto"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: false,
+
+
     
 
 
