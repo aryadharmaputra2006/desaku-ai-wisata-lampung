@@ -127,7 +127,7 @@ const wisataData = [
     dayaTarik: ["Konservasi kupu-kupu", "Wisata edukasi"],
     fasilitas: [],
     jamOperasional: null,
-    hargaTiket: null,
+    hargaTiket: 15000,
     informasiTambahan: null,
     rating: null,
     populer: false,
