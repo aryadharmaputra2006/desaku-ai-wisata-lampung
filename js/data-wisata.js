@@ -638,8 +638,8 @@ const wisataData = [
     kategori: "Air Terjun",
     kabupaten: "Lampung Tengah",
     lokasi: "Desa Kota Batu, Kecamatan Pubian, Lampung Tengah",
-    gambar: "assets/images/wisata/curup-tujuh.jpg",
-    galeri: ["assets/images/wisata/curup-tujuh.jpg"],
+    gambar: "https://disparekraf.lampungprov.go.id/berkas/uploads/oxLhGuqkuzCrbh42pZZ8Sey4WS0RYuAvIsaTGEt5.webp",
+    galeri: ["https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNjv0GQGTQ_Q-grTCDoXufcS7SkAjJ5p2FYXBbTD69dQ&s=10"],
     deskripsi: "Air terjun di kawasan yang masih asri di Pubian.",
     dayaTarik: ["Air terjun alami", "Suasana asri"],
     fasilitas: [],
@@ -650,6 +650,9 @@ const wisataData = [
     populer: false,
     maps: "https://www.google.com/maps/search/?api=1&query=Air+Terjun+Curup+Tujuh+Pubian"
   },
+  
+
+
 
 
   // ==================== 7. TANGGAMUS (kode: TG) ====================
