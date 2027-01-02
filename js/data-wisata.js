@@ -435,6 +435,23 @@ const wisataData = [
     populer: false,
     maps: "https://www.google.com/maps/search/?api=1&query=Pantai+Wartawan+Lampung+Selatan"
   },
+  {
+
+    id: "11-LS",
+    nama: "Pantai Pasir Putih",
+    kategori: "Pantai",
+    kabupaten: "Lampung Selatan",
+    lokasi: "Rangai Tri Tunggal, Kecamatan Katibung, Lampung Selatan",
+    gambar: "assets/images/wisata/pasir-putih.jpg",
+    galeri: ["assets/images/wisata/pasir-putih.jpg"],
+    deskripsi: "Pantai di Katibung yang biasa dikunjungi saat akhir pekan.",
+    dayaTarik: ["Pemandangan laut", "Rekreasi keluarga"],
+    fasilitas: [],
+    jamOperasional: null,
+    hargaTiket: null,
+    informasiTambahan: null,
+    rating: null,
+    populer: false,
 
 
   
